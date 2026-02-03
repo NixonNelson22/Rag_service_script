@@ -1,0 +1,17 @@
+[Unit]
+Description=GayatriApp RAG Indexer (nightly 9PM-6AM)
+After=network.target ollama.service
+
+[Service]
+Type=simple
+User=%i
+WorkingDirectory=%h/RAG_SERVICE
+ExecStart=%h/RAG_SERVICE/.venv/bin/python %h/RAG_SERVICE/rag_service.py
+Environment=RAG_REPO_PATH=%h/GayatriApp/gayatri_invoice/gayatriapp
+Environment=RAG_EMBED_MODEL=all-minilm
+Restart=on-failure
+RestartSec=60s
+
+[Install]
+WantedBy=default.target
+
