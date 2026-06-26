@@ -1,0 +1,1915 @@
+2026-05-11 15:28:33,971 Indexing project=actis_rmm repo=/home/nixonpaliakkara/Actis_RMM deps=['actis_rmm_onprem'] model=nomic-embed-text
+2026-05-11 15:28:34,355 Loaded ignore patterns (378) from .gitignore/.ragignore/.ignore
+2026-05-11 15:28:34,621 Scanning /home/nixonpaliakkara/Actis_RMM (1 files)
+2026-05-11 15:28:34,621 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud (7 files)
+2026-05-11 15:28:34,967   + 2 chunks from compose.yaml
+2026-05-11 15:28:35,058   + 1 chunks from compose.staging.yaml
+2026-05-11 15:28:35,465   + 2 chunks from compose.dev.yaml
+2026-05-11 15:28:35,465 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend (22 files)
+2026-05-11 15:28:35,744   + 2 chunks from .readthedocs.yml
+2026-05-11 15:28:36,413   + 4 chunks from .pre-commit-config.yaml
+2026-05-11 15:28:39,755   + 21 chunks from schema.yml
+2026-05-11 15:28:42,208   + 10 chunks from pyproject.toml
+2026-05-11 15:28:42,406   + 1 chunks from docker-compose.docs.yml
+2026-05-11 15:28:42,644   + 1 chunks from manage.py
+2026-05-11 15:28:42,644 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/utility (13 files)
+2026-05-11 15:28:42,645 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin (2 files)
+2026-05-11 15:28:42,780   + 1 chunks from __init__.py
+2026-05-11 15:28:42,917   + 2 chunks from conftest.py
+2026-05-11 15:28:42,918 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management (6 files)
+2026-05-11 15:28:43,164   + 2 chunks from models.py
+2026-05-11 15:28:43,225 Progress: 50 chunks
+2026-05-11 15:28:43,225   + 1 chunks from apps.py
+2026-05-11 15:28:43,284   + 1 chunks from tests.py
+2026-05-11 15:28:43,345   + 1 chunks from views.py
+2026-05-11 15:28:43,407   + 1 chunks from admin.py
+2026-05-11 15:28:43,408 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/migrations (3 files)
+2026-05-11 15:28:43,784   + 1 chunks from 0002_initial.py
+2026-05-11 15:28:44,033   + 1 chunks from 0001_initial.py
+2026-05-11 15:28:44,034 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/api (3 files)
+2026-05-11 15:28:44,035 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users (9 files)
+2026-05-11 15:28:44,345   + 1 chunks from urls.py
+2026-05-11 15:28:44,758   + 3 chunks from models.py
+2026-05-11 15:28:44,904   + 2 chunks from apps.py
+2026-05-11 15:28:44,987   + 1 chunks from context_processors.py
+2026-05-11 15:28:45,531   + 6 chunks from views.py
+2026-05-11 15:28:45,957   + 5 chunks from forms.py
+2026-05-11 15:28:46,642   + 5 chunks from adapters.py
+2026-05-11 15:28:46,883   + 1 chunks from admin.py
+2026-05-11 15:28:46,883 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/migrations (2 files)
+2026-05-11 15:28:47,253   + 1 chunks from 0001_initial.py
+2026-05-11 15:28:47,253 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/api (4 files)
+2026-05-11 15:28:47,402   + 2 chunks from serializers.py
+2026-05-11 15:28:47,680   + 2 chunks from views.py
+2026-05-11 15:28:47,978   + 3 chunks from permissions.py
+2026-05-11 15:28:47,979 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests (7 files)
+2026-05-11 15:28:48,057   + 1 chunks from test_models.py
+2026-05-11 15:28:48,478   + 2 chunks from test_forms.py
+2026-05-11 15:28:48,779   + 3 chunks from test_urls.py
+2026-05-11 15:28:49,314   + 3 chunks from factories.py
+2026-05-11 15:28:50,042 Progress: 100 chunks
+2026-05-11 15:28:50,491   + 7 chunks from test_admin.py
+2026-05-11 15:28:51,993   + 10 chunks from test_views.py
+2026-05-11 15:28:51,993 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests/api (4 files)
+2026-05-11 15:28:52,292   + 3 chunks from test_urls.py
+2026-05-11 15:28:52,898   + 4 chunks from test_views.py
+2026-05-11 15:28:53,190   + 3 chunks from test_openapi.py
+2026-05-11 15:28:53,190 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring (6 files)
+2026-05-11 15:28:53,530   + 4 chunks from models.py
+2026-05-11 15:28:53,588   + 1 chunks from apps.py
+2026-05-11 15:28:53,646   + 1 chunks from tests.py
+2026-05-11 15:28:53,708   + 1 chunks from views.py
+2026-05-11 15:28:53,767   + 1 chunks from admin.py
+2026-05-11 15:28:53,767 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/migrations (3 files)
+2026-05-11 15:28:54,098   + 1 chunks from 0002_initial.py
+2026-05-11 15:28:54,376   + 1 chunks from 0001_initial.py
+2026-05-11 15:28:54,376 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api (3 files)
+2026-05-11 15:28:54,650   + 4 chunks from serializers.py
+2026-05-11 15:28:56,224 Progress: 150 chunks
+2026-05-11 15:28:56,717   + 16 chunks from views.py
+2026-05-11 15:28:56,718 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients (1 files)
+2026-05-11 15:28:56,719 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/device (3 files)
+2026-05-11 15:28:58,597   + 13 chunks from clients.py
+2026-05-11 15:28:59,230   + 7 chunks from models.py
+2026-05-11 15:28:59,231 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure (6 files)
+2026-05-11 15:28:59,684   + 5 chunks from models.py
+2026-05-11 15:28:59,746   + 1 chunks from apps.py
+2026-05-11 15:28:59,805   + 1 chunks from tests.py
+2026-05-11 15:28:59,866   + 1 chunks from views.py
+2026-05-11 15:29:00,108   + 4 chunks from admin.py
+2026-05-11 15:29:00,108 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/migrations (3 files)
+2026-05-11 15:29:00,443   + 1 chunks from 0002_initial.py
+2026-05-11 15:29:00,724   + 1 chunks from 0001_initial.py
+2026-05-11 15:29:00,724 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/api (4 files)
+2026-05-11 15:29:01,075   + 6 chunks from serializers.py
+2026-05-11 15:29:01,311   + 3 chunks from views.py
+2026-05-11 15:29:01,311 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access (6 files)
+2026-05-11 15:29:01,924 Progress: 200 chunks
+2026-05-11 15:29:02,082   + 6 chunks from models.py
+2026-05-11 15:29:02,140   + 1 chunks from apps.py
+2026-05-11 15:29:02,197   + 1 chunks from tests.py
+2026-05-11 15:29:02,259   + 1 chunks from views.py
+2026-05-11 15:29:02,432   + 3 chunks from admin.py
+2026-05-11 15:29:02,432 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/migrations (3 files)
+2026-05-11 15:29:02,760   + 1 chunks from 0002_initial.py
+2026-05-11 15:29:03,040   + 1 chunks from 0001_initial.py
+2026-05-11 15:29:03,040 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/api (4 files)
+2026-05-11 15:29:03,454   + 6 chunks from serializers.py
+2026-05-11 15:29:03,888   + 4 chunks from views.py
+2026-05-11 15:29:04,844   + 10 chunks from permissions.py
+2026-05-11 15:29:04,845 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/css (1 files)
+2026-05-11 15:29:04,845 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/js (1 files)
+2026-05-11 15:29:04,906   + 1 chunks from project.js
+2026-05-11 15:29:04,907 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/images/favicons (1 files)
+2026-05-11 15:29:04,907 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/fonts (1 files)
+2026-05-11 15:29:04,907 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core (6 files)
+2026-05-11 15:29:05,781   + 6 chunks from models.py
+2026-05-11 15:29:05,852   + 1 chunks from apps.py
+2026-05-11 15:29:05,923   + 1 chunks from tests.py
+2026-05-11 15:29:05,995   + 1 chunks from views.py
+2026-05-11 15:29:06,066   + 1 chunks from admin.py
+2026-05-11 15:29:06,066 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core/migrations (1 files)
+2026-05-11 15:29:06,066 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib (1 files)
+2026-05-11 15:29:06,238   + 1 chunks from __init__.py
+2026-05-11 15:29:06,238 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites (1 files)
+2026-05-11 15:29:06,408   + 1 chunks from __init__.py
+2026-05-11 15:29:06,408 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites/migrations (2 files)
+2026-05-11 15:29:06,543   + 1 chunks from __init__.py
+2026-05-11 15:29:06,775   + 1 chunks from 0001_initial.py
+2026-05-11 15:29:06,775 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale (1 files)
+2026-05-11 15:29:06,775 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale/en_US/LC_MESSAGES (1 files)
+2026-05-11 15:29:06,775 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs (8 files)
+2026-05-11 15:29:06,833   + 1 chunks from __init__.py
+2026-05-11 15:29:07,611 Progress: 250 chunks
+2026-05-11 15:29:07,935   + 6 chunks from conf.py
+2026-05-11 15:29:07,935 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs/api (24 files)
+2026-05-11 15:29:07,935 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config (6 files)
+2026-05-11 15:29:08,499   + 4 chunks from urls.py
+2026-05-11 15:29:08,638   + 1 chunks from asgi.py
+2026-05-11 15:29:09,047   + 3 chunks from api_router.py
+2026-05-11 15:29:09,237   + 1 chunks from websocket.py
+2026-05-11 15:29:09,749   + 4 chunks from wsgi.py
+2026-05-11 15:29:09,749 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config/settings (5 files)
+2026-05-11 15:29:10,727   + 4 chunks from test.py
+2026-05-11 15:29:14,338   + 17 chunks from production.py
+2026-05-11 15:29:17,363 Progress: 300 chunks
+2026-05-11 15:29:22,058   + 38 chunks from base.py
+2026-05-11 15:29:23,628   + 7 chunks from local.py
+2026-05-11 15:29:23,629 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend (17 files)
+2026-05-11 15:29:23,956   + 2 chunks from vite.config.js
+2026-05-11 15:29:24,286   + 2 chunks from eslint.config.js
+2026-05-11 15:29:24,648   + 2 chunks from index.html
+2026-05-11 15:29:24,648 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public (1 files)
+2026-05-11 15:29:24,648 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public/mock (6 files)
+2026-05-11 15:29:24,648 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src (3 files)
+2026-05-11 15:29:24,790   + 1 chunks from config.js
+2026-05-11 15:29:24,872   + 1 chunks from main.js
+2026-05-11 15:29:24,873 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/views (9 files)
+2026-05-11 15:29:24,873 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/assets (3 files)
+2026-05-11 15:29:24,873 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/router (1 files)
+2026-05-11 15:29:25,420   + 4 chunks from index.js
+2026-05-11 15:29:25,420 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/components (6 files)
+2026-05-11 15:29:25,420 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/layouts (1 files)
+2026-05-11 15:29:25,420 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/.vscode (1 files)
+2026-05-11 15:29:25,421 Completed indexing actis_rmm: 343 chunks
+2026-05-11 15:29:25,801 Indexing project=actis_rmm_onprem repo=/home/nixonpaliakkara/Actis-RMM-onprem deps=['actis_rmm'] model=nomic-embed-text
+2026-05-11 15:29:25,802 Loaded ignore patterns (11) from .gitignore/.ragignore/.ignore
+2026-05-11 15:29:25,835 Scanning /home/nixonpaliakkara/Actis-RMM-onprem (1 files)
+2026-05-11 15:29:25,835 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/backend (6 files)
+2026-05-11 15:29:26,007   + 1 chunks from pyproject.toml
+2026-05-11 15:29:26,008 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/backend/app (3 files)
+2026-05-11 15:29:26,394   + 1 chunks from dependencies.py
+2026-05-11 15:29:26,894   + 5 chunks from sse.py
+2026-05-11 15:29:27,169   + 3 chunks from main.py
+2026-05-11 15:29:27,169 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/backend/app/routers (5 files)
+2026-05-11 15:29:27,314   + 1 chunks from status.py
+2026-05-11 15:29:29,063   + 9 chunks from rooms.py
+2026-05-11 15:29:31,342   + 14 chunks from managedevices.py
+2026-05-11 15:29:31,546   + 2 chunks from auth.py
+2026-05-11 15:29:31,546 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/backend/app/services (4 files)
+2026-05-11 15:29:32,753   + 6 chunks from devicemonitor.py
+2026-05-11 15:29:33,926   + 6 chunks from devicescan.py
+2026-05-11 15:29:34,126 Progress: 50 chunks
+2026-05-11 15:29:34,344   + 4 chunks from portscan.py
+2026-05-11 15:29:34,345 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/backend/app/assets (1 files)
+2026-05-11 15:29:34,345 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/backend/app/models (3 files)
+2026-05-11 15:29:34,785   + 5 chunks from room.py
+2026-05-11 15:29:34,981   + 2 chunks from __init__.py
+2026-05-11 15:29:36,332   + 11 chunks from device.py
+2026-05-11 15:29:36,332 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/backend/app/db (3 files)
+2026-05-11 15:29:37,220   + 6 chunks from models.py
+2026-05-11 15:29:37,358   + 1 chunks from __init__.py
+2026-05-11 15:29:37,554   + 3 chunks from session.py
+2026-05-11 15:29:37,555 Completed indexing actis_rmm_onprem: 80 chunks
+2026-05-11 15:31:35,330 Search failed for actis_rmm: 
+2026-05-11 15:31:35,330 Search failed for actis_rmm_onprem: 
+2026-05-11 15:31:35,713 Search failed for actis_rmm_onprem: 
+2026-05-11 15:31:35,714 Search failed for actis_rmm: 
+2026-05-11 15:31:57,911 Search failed for actis_rmm: 
+2026-05-11 15:31:57,911 Search failed for actis_rmm_onprem: 
+2026-05-11 16:01:30,014 RAG daemon running (idle threshold=600000ms)
+2026-05-11 16:23:56,438 RAG daemon running (idle threshold=600000ms)
+2026-05-11 16:31:10,985 RAG daemon running (idle threshold=600000ms)
+2026-05-11 16:37:22,330 RAG daemon running (idle threshold=600000ms)
+2026-05-11 17:44:47,813 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-11 18:27:08,664 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-11 18:30:27,180 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-11 18:41:41,402 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-11 18:41:52,087 Indexing project=claude_memory repo=/home/nixonpaliakkara/.claude/projects deps=[] model=nomic-embed-text
+2026-05-11 18:41:52,089 Loaded ignore patterns (1) from .gitignore/.ragignore/.ignore
+2026-05-11 18:41:53,041 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud (6 files)
+2026-05-11 18:41:53,041 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-RAG-SERVICE (13 files)
+2026-05-11 18:41:53,041 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-RAG-SERVICE/memory (3 files)
+2026-05-11 18:41:53,041 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-RAG-SERVICE/01fda18c-b0f9-415c-9a9b-03a0d3076722/tool-results (1 files)
+2026-05-11 18:41:53,042 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM (1 files)
+2026-05-11 18:41:53,042 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend-docs (1 files)
+2026-05-11 18:41:53,042 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend (19 files)
+2026-05-11 18:41:53,042 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend/c0e8fb43-bbcf-4a19-909d-3d2f3e8869f4/subagents (2 files)
+2026-05-11 18:41:53,042 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend/627f1cc9-6408-489f-b40b-8349fc89f44c/subagents (2 files)
+2026-05-11 18:41:53,042 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend/53b1c092-6c33-48a9-89c5-a60fe1c731b8/subagents (2 files)
+2026-05-11 18:41:53,042 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara (1 files)
+2026-05-11 18:41:53,042 Completed indexing claude_memory: 0 chunks
+2026-05-11 18:42:23,939 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-11 18:42:56,021 Indexing project=claude_memory repo=/home/nixonpaliakkara/.claude/projects deps=[] model=nomic-embed-text
+2026-05-11 18:42:56,023 Loaded ignore patterns (1) from .gitignore/.ragignore/.ignore
+2026-05-11 18:42:56,089 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud (6 files)
+2026-05-11 18:42:56,089 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-RAG-SERVICE (13 files)
+2026-05-11 18:42:56,089 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-RAG-SERVICE/memory (3 files)
+2026-05-11 18:42:56,569   + 3 chunks from feedback_reuse_cli.md
+2026-05-11 18:42:57,999   + 8 chunks from project_rag_mcp.md
+2026-05-11 18:42:58,139   + 1 chunks from MEMORY.md
+2026-05-11 18:42:58,139 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-RAG-SERVICE/01fda18c-b0f9-415c-9a9b-03a0d3076722/tool-results (1 files)
+2026-05-11 18:42:58,139 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM (1 files)
+2026-05-11 18:42:58,139 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend-docs (1 files)
+2026-05-11 18:42:58,139 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend (19 files)
+2026-05-11 18:42:58,139 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend/c0e8fb43-bbcf-4a19-909d-3d2f3e8869f4/subagents (2 files)
+2026-05-11 18:42:58,139 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend/627f1cc9-6408-489f-b40b-8349fc89f44c/subagents (2 files)
+2026-05-11 18:42:58,139 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend/53b1c092-6c33-48a9-89c5-a60fe1c731b8/subagents (2 files)
+2026-05-11 18:42:58,139 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara (1 files)
+2026-05-11 18:42:58,140 Completed indexing claude_memory: 12 chunks
+2026-05-11 18:43:30,567 Indexing project=claude_memory repo=/home/nixonpaliakkara/.claude/projects deps=[] model=nomic-embed-text
+2026-05-11 18:43:30,569 Loaded ignore patterns (1) from .gitignore/.ragignore/.ignore
+2026-05-11 18:43:30,629 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud (6 files)
+2026-05-11 18:43:30,629 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-RAG-SERVICE (13 files)
+2026-05-11 18:43:30,629 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-RAG-SERVICE/memory (3 files)
+2026-05-11 18:43:31,085   + 3 chunks from feedback_reuse_cli.md
+2026-05-11 18:43:32,882   + 10 chunks from project_rag_mcp.md
+2026-05-11 18:43:33,028   + 1 chunks from MEMORY.md
+2026-05-11 18:43:33,028 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-RAG-SERVICE/01fda18c-b0f9-415c-9a9b-03a0d3076722/tool-results (1 files)
+2026-05-11 18:43:33,028 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM (1 files)
+2026-05-11 18:43:33,028 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend-docs (1 files)
+2026-05-11 18:43:33,029 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend (19 files)
+2026-05-11 18:43:33,029 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend/c0e8fb43-bbcf-4a19-909d-3d2f3e8869f4/subagents (2 files)
+2026-05-11 18:43:33,029 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend/627f1cc9-6408-489f-b40b-8349fc89f44c/subagents (2 files)
+2026-05-11 18:43:33,029 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara-Actis-RMM-Cloud-backend/53b1c092-6c33-48a9-89c5-a60fe1c731b8/subagents (2 files)
+2026-05-11 18:43:33,029 Scanning /home/nixonpaliakkara/.claude/projects/-home-nixonpaliakkara (1 files)
+2026-05-11 18:43:33,030 Completed indexing claude_memory: 14 chunks
+2026-05-12 09:55:15,187 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-12 15:46:08,786 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-12 15:54:02,535 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-12 16:11:39,679 Indexing project=backend repo=/home/nixonpaliakkara/Actis_RMM/Cloud/backend deps=[] model=nomic-embed-text
+2026-05-12 16:11:41,837 Loaded ignore patterns (149) from .gitignore/.ragignore/.ignore
+2026-05-12 16:11:42,316 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend (22 files)
+2026-05-12 16:11:43,904   + 2 chunks from .readthedocs.yml
+2026-05-12 16:11:48,486   + 4 chunks from .pre-commit-config.yaml
+2026-05-12 16:12:04,410   + 21 chunks from schema.yml
+2026-05-12 16:12:20,756   + 10 chunks from pyproject.toml
+2026-05-12 16:12:28,786   + 7 chunks from README.md
+2026-05-12 16:12:29,930   + 1 chunks from docker-compose.docs.yml
+2026-05-12 16:12:31,518   + 1 chunks from manage.py
+2026-05-12 16:12:31,519 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/utility (13 files)
+2026-05-12 16:12:31,521 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin (2 files)
+2026-05-12 16:12:32,306   + 1 chunks from __init__.py
+2026-05-12 16:12:34,173   + 2 chunks from conftest.py
+2026-05-12 16:12:34,174 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management (6 files)
+2026-05-12 16:12:34,612 Progress: 50 chunks
+2026-05-12 16:12:35,846   + 2 chunks from models.py
+2026-05-12 16:12:36,113   + 1 chunks from apps.py
+2026-05-12 16:12:36,290   + 1 chunks from tests.py
+2026-05-12 16:12:36,456   + 1 chunks from views.py
+2026-05-12 16:12:36,761   + 1 chunks from admin.py
+2026-05-12 16:12:36,762 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/migrations (3 files)
+2026-05-12 16:12:39,530   + 1 chunks from 0002_initial.py
+2026-05-12 16:12:41,514   + 1 chunks from 0001_initial.py
+2026-05-12 16:12:41,514 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/api (3 files)
+2026-05-12 16:12:41,516 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users (9 files)
+2026-05-12 16:12:42,592   + 1 chunks from urls.py
+2026-05-12 16:12:44,601   + 3 chunks from models.py
+2026-05-12 16:12:45,351   + 2 chunks from apps.py
+2026-05-12 16:12:45,754   + 1 chunks from context_processors.py
+2026-05-12 16:12:48,795   + 6 chunks from views.py
+2026-05-12 16:12:52,201   + 5 chunks from forms.py
+2026-05-12 16:12:58,521   + 5 chunks from adapters.py
+2026-05-12 16:13:00,791   + 1 chunks from admin.py
+2026-05-12 16:13:00,792 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/migrations (2 files)
+2026-05-12 16:13:04,154   + 1 chunks from 0001_initial.py
+2026-05-12 16:13:04,155 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/api (4 files)
+2026-05-12 16:13:04,812   + 2 chunks from serializers.py
+2026-05-12 16:13:07,140   + 2 chunks from views.py
+2026-05-12 16:13:08,644   + 3 chunks from permissions.py
+2026-05-12 16:13:08,645 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests (7 files)
+2026-05-12 16:13:09,018   + 1 chunks from test_models.py
+2026-05-12 16:13:12,155   + 2 chunks from test_forms.py
+2026-05-12 16:13:13,813   + 3 chunks from test_urls.py
+2026-05-12 16:13:16,414   + 3 chunks from factories.py
+2026-05-12 16:13:20,038 Progress: 100 chunks
+2026-05-12 16:13:24,531   + 7 chunks from test_admin.py
+2026-05-12 16:13:34,378   + 10 chunks from test_views.py
+2026-05-12 16:13:34,378 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests/api (4 files)
+2026-05-12 16:13:36,178   + 3 chunks from test_urls.py
+2026-05-12 16:13:39,926   + 4 chunks from test_views.py
+2026-05-12 16:13:41,488   + 3 chunks from test_openapi.py
+2026-05-12 16:13:41,489 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring (6 files)
+2026-05-12 16:13:41,950   + 1 chunks from models.py
+2026-05-12 16:13:42,141   + 1 chunks from apps.py
+2026-05-12 16:13:42,296   + 1 chunks from tests.py
+2026-05-12 16:13:42,466   + 1 chunks from views.py
+2026-05-12 16:13:42,645   + 1 chunks from admin.py
+2026-05-12 16:13:42,646 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/migrations (4 files)
+2026-05-12 16:13:44,673   + 1 chunks from 0003_remove_room_device_remove_devicegroup_created_by_and_more.py
+2026-05-12 16:13:47,527   + 1 chunks from 0002_initial.py
+2026-05-12 16:13:49,806   + 1 chunks from 0001_initial.py
+2026-05-12 16:13:49,806 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api (3 files)
+2026-05-12 16:13:49,966   + 1 chunks from serializers.py
+2026-05-12 16:14:01,779   + 14 chunks from views.py
+2026-05-12 16:14:01,780 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients (1 files)
+2026-05-12 16:14:01,781 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/device (3 files)
+2026-05-12 16:14:03,278 Progress: 150 chunks
+2026-05-12 16:14:14,200   + 13 chunks from clients.py
+2026-05-12 16:14:17,376   + 7 chunks from models.py
+2026-05-12 16:14:17,377 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure (6 files)
+2026-05-12 16:14:19,174   + 5 chunks from models.py
+2026-05-12 16:14:19,369   + 1 chunks from apps.py
+2026-05-12 16:14:19,573   + 1 chunks from tests.py
+2026-05-12 16:14:19,800   + 1 chunks from views.py
+2026-05-12 16:14:20,408   + 3 chunks from admin.py
+2026-05-12 16:14:20,408 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/migrations (4 files)
+2026-05-12 16:14:20,831   + 1 chunks from 0003_delete_room.py
+2026-05-12 16:14:23,862   + 1 chunks from 0002_initial.py
+2026-05-12 16:14:26,192   + 1 chunks from 0001_initial.py
+2026-05-12 16:14:26,193 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/api (4 files)
+2026-05-12 16:14:27,563   + 6 chunks from serializers.py
+2026-05-12 16:14:28,722   + 3 chunks from views.py
+2026-05-12 16:14:28,723 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access (7 files)
+2026-05-12 16:14:34,137   + 7 chunks from models.py
+2026-05-12 16:14:34,301   + 1 chunks from apps.py
+2026-05-12 16:14:34,482 Progress: 200 chunks
+2026-05-12 16:14:34,482   + 1 chunks from tests.py
+2026-05-12 16:14:34,646   + 1 chunks from views.py
+2026-05-12 16:14:41,618   + 17 chunks from test_permissions.py
+2026-05-12 16:14:42,187   + 3 chunks from admin.py
+2026-05-12 16:14:42,188 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/migrations (3 files)
+2026-05-12 16:14:45,019   + 1 chunks from 0002_initial.py
+2026-05-12 16:14:47,514   + 1 chunks from 0001_initial.py
+2026-05-12 16:14:47,514 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/api (4 files)
+2026-05-12 16:14:49,158   + 6 chunks from serializers.py
+2026-05-12 16:14:50,990   + 3 chunks from views.py
+2026-05-12 16:15:05,156   + 10 chunks from permissions.py
+2026-05-12 16:15:05,159 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/css (1 files)
+2026-05-12 16:15:05,159 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/js (1 files)
+2026-05-12 16:15:05,315   + 1 chunks from project.js
+2026-05-12 16:15:05,316 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/images/favicons (1 files)
+2026-05-12 16:15:05,316 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/fonts (1 files)
+2026-05-12 16:15:05,317 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core (6 files)
+2026-05-12 16:15:07,046   + 3 chunks from mixins.py
+2026-05-12 16:15:08,892 Progress: 250 chunks
+2026-05-12 16:15:09,124   + 6 chunks from models.py
+2026-05-12 16:15:09,261   + 1 chunks from apps.py
+2026-05-12 16:15:09,413   + 1 chunks from tests.py
+2026-05-12 16:15:09,612   + 1 chunks from admin.py
+2026-05-12 16:15:09,612 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core/migrations (1 files)
+2026-05-12 16:15:09,613 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib (1 files)
+2026-05-12 16:15:10,265   + 1 chunks from __init__.py
+2026-05-12 16:15:10,266 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites (1 files)
+2026-05-12 16:15:10,880   + 1 chunks from __init__.py
+2026-05-12 16:15:10,880 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites/migrations (2 files)
+2026-05-12 16:15:11,487   + 1 chunks from __init__.py
+2026-05-12 16:15:13,500   + 1 chunks from 0001_initial.py
+2026-05-12 16:15:13,500 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale (1 files)
+2026-05-12 16:15:17,862   + 4 chunks from README.md
+2026-05-12 16:15:17,863 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale/en_US/LC_MESSAGES (1 files)
+2026-05-12 16:15:17,863 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs (8 files)
+2026-05-12 16:15:18,177   + 1 chunks from __init__.py
+2026-05-12 16:15:26,890   + 6 chunks from conf.py
+2026-05-12 16:15:26,890 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs/api (24 files)
+2026-05-12 16:15:26,891 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config (6 files)
+2026-05-12 16:15:30,945   + 4 chunks from urls.py
+2026-05-12 16:15:31,967   + 1 chunks from asgi.py
+2026-05-12 16:15:33,698   + 2 chunks from api_router.py
+2026-05-12 16:15:34,963   + 1 chunks from websocket.py
+2026-05-12 16:15:37,953   + 4 chunks from wsgi.py
+2026-05-12 16:15:37,954 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config/settings (5 files)
+2026-05-12 16:15:45,885   + 4 chunks from test.py
+2026-05-12 16:16:08,615 Progress: 300 chunks
+2026-05-12 16:16:13,310   + 17 chunks from production.py
+2026-05-12 16:17:13,617   + 38 chunks from base.py
+2026-05-12 16:17:26,176   + 7 chunks from local.py
+2026-05-12 16:17:26,182 Completed indexing backend: 348 chunks
+2026-05-12 17:42:17,839 Indexing project=cloud repo=/home/nixonpaliakkara/Actis_RMM/Cloud deps=[] model=nomic-embed-text
+2026-05-12 17:42:19,461 Loaded ignore patterns (230) from .gitignore/.ragignore/.ignore
+2026-05-12 17:42:19,929 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud (7 files)
+2026-05-12 17:42:22,009   + 2 chunks from compose.yaml
+2026-05-12 17:42:54,933   + 29 chunks from CLAUDE.md
+2026-05-12 17:42:59,204   + 4 chunks from README.md
+2026-05-12 17:42:59,702   + 1 chunks from compose.staging.yaml
+2026-05-12 17:43:02,181   + 2 chunks from compose.dev.yaml
+2026-05-12 17:43:02,182 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/.claude (1 files)
+2026-05-12 17:43:02,184 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend (22 files)
+2026-05-12 17:43:03,793   + 2 chunks from .readthedocs.yml
+2026-05-12 17:43:08,628   + 4 chunks from .pre-commit-config.yaml
+2026-05-12 17:43:13,628 Progress: 50 chunks
+2026-05-12 17:43:25,064   + 21 chunks from schema.yml
+2026-05-12 17:43:41,819   + 10 chunks from pyproject.toml
+2026-05-12 17:43:49,568   + 7 chunks from README.md
+2026-05-12 17:43:50,662   + 1 chunks from docker-compose.docs.yml
+2026-05-12 17:43:52,326   + 1 chunks from manage.py
+2026-05-12 17:43:52,326 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/utility (13 files)
+2026-05-12 17:43:52,329 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin (2 files)
+2026-05-12 17:43:52,961   + 1 chunks from __init__.py
+2026-05-12 17:43:53,563   + 2 chunks from conftest.py
+2026-05-12 17:43:53,564 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management (6 files)
+2026-05-12 17:43:54,858   + 2 chunks from models.py
+2026-05-12 17:43:55,043   + 1 chunks from apps.py
+2026-05-12 17:43:55,204   + 1 chunks from tests.py
+2026-05-12 17:43:55,368   + 1 chunks from views.py
+2026-05-12 17:43:55,546   + 1 chunks from admin.py
+2026-05-12 17:43:55,546 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/migrations (3 files)
+2026-05-12 17:43:58,437   + 1 chunks from 0002_initial.py
+2026-05-12 17:44:00,380   + 1 chunks from 0001_initial.py
+2026-05-12 17:44:00,380 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/api (3 files)
+2026-05-12 17:44:00,384 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users (9 files)
+2026-05-12 17:44:01,433   + 1 chunks from urls.py
+2026-05-12 17:44:03,380   + 3 chunks from models.py
+2026-05-12 17:44:03,813 Progress: 100 chunks
+2026-05-12 17:44:04,097   + 2 chunks from apps.py
+2026-05-12 17:44:04,526   + 1 chunks from context_processors.py
+2026-05-12 17:44:07,549   + 6 chunks from views.py
+2026-05-12 17:44:09,564   + 5 chunks from forms.py
+2026-05-12 17:44:14,278   + 5 chunks from adapters.py
+2026-05-12 17:44:15,991   + 1 chunks from admin.py
+2026-05-12 17:44:15,991 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/migrations (2 files)
+2026-05-12 17:44:18,775   + 1 chunks from 0001_initial.py
+2026-05-12 17:44:18,775 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/api (4 files)
+2026-05-12 17:44:19,306   + 2 chunks from serializers.py
+2026-05-12 17:44:20,878   + 2 chunks from views.py
+2026-05-12 17:44:22,309   + 3 chunks from permissions.py
+2026-05-12 17:44:22,310 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests (7 files)
+2026-05-12 17:44:22,672   + 1 chunks from test_models.py
+2026-05-12 17:44:25,759   + 2 chunks from test_forms.py
+2026-05-12 17:44:27,464   + 3 chunks from test_urls.py
+2026-05-12 17:44:29,974   + 3 chunks from factories.py
+2026-05-12 17:44:38,130   + 7 chunks from test_admin.py
+2026-05-12 17:44:45,546 Progress: 150 chunks
+2026-05-12 17:44:48,079   + 10 chunks from test_views.py
+2026-05-12 17:44:48,079 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests/api (4 files)
+2026-05-12 17:44:49,940   + 3 chunks from test_urls.py
+2026-05-12 17:44:53,683   + 4 chunks from test_views.py
+2026-05-12 17:44:55,285   + 3 chunks from test_openapi.py
+2026-05-12 17:44:55,286 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring (6 files)
+2026-05-12 17:44:55,693   + 1 chunks from models.py
+2026-05-12 17:44:55,921   + 1 chunks from apps.py
+2026-05-12 17:44:56,085   + 1 chunks from tests.py
+2026-05-12 17:44:56,256   + 1 chunks from views.py
+2026-05-12 17:44:56,477   + 1 chunks from admin.py
+2026-05-12 17:44:56,477 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/migrations (4 files)
+2026-05-12 17:44:58,612   + 1 chunks from 0003_remove_room_device_remove_devicegroup_created_by_and_more.py
+2026-05-12 17:45:01,489   + 1 chunks from 0002_initial.py
+2026-05-12 17:45:03,776   + 1 chunks from 0001_initial.py
+2026-05-12 17:45:03,776 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api (3 files)
+2026-05-12 17:45:03,968   + 1 chunks from serializers.py
+2026-05-12 17:45:15,580   + 14 chunks from views.py
+2026-05-12 17:45:15,582 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients (1 files)
+2026-05-12 17:45:15,583 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/device (3 files)
+2026-05-12 17:45:28,254   + 13 chunks from clients.py
+2026-05-12 17:45:29,029 Progress: 200 chunks
+2026-05-12 17:45:31,518   + 7 chunks from models.py
+2026-05-12 17:45:31,522 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure (6 files)
+2026-05-12 17:45:33,367   + 5 chunks from models.py
+2026-05-12 17:45:33,531   + 1 chunks from apps.py
+2026-05-12 17:45:33,699   + 1 chunks from tests.py
+2026-05-12 17:45:33,869   + 1 chunks from views.py
+2026-05-12 17:45:34,485   + 3 chunks from admin.py
+2026-05-12 17:45:34,486 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/migrations (4 files)
+2026-05-12 17:45:34,866   + 1 chunks from 0003_delete_room.py
+2026-05-12 17:45:37,737   + 1 chunks from 0002_initial.py
+2026-05-12 17:45:40,914   + 1 chunks from 0001_initial.py
+2026-05-12 17:45:40,915 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/api (4 files)
+2026-05-12 17:45:42,509   + 6 chunks from serializers.py
+2026-05-12 17:45:43,706   + 3 chunks from views.py
+2026-05-12 17:45:43,709 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access (7 files)
+2026-05-12 17:45:52,258   + 7 chunks from models.py
+2026-05-12 17:45:52,718   + 1 chunks from apps.py
+2026-05-12 17:45:52,930   + 1 chunks from tests.py
+2026-05-12 17:45:53,191   + 1 chunks from views.py
+2026-05-12 17:45:58,431 Progress: 250 chunks
+2026-05-12 17:46:01,506   + 17 chunks from test_permissions.py
+2026-05-12 17:46:02,099   + 3 chunks from admin.py
+2026-05-12 17:46:02,100 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/migrations (3 files)
+2026-05-12 17:46:05,083   + 1 chunks from 0002_initial.py
+2026-05-12 17:46:07,546   + 1 chunks from 0001_initial.py
+2026-05-12 17:46:07,546 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/api (4 files)
+2026-05-12 17:46:09,200   + 6 chunks from serializers.py
+2026-05-12 17:46:10,993   + 3 chunks from views.py
+2026-05-12 17:46:23,233   + 9 chunks from permissions.py
+2026-05-12 17:46:23,235 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/css (1 files)
+2026-05-12 17:46:23,235 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/js (1 files)
+2026-05-12 17:46:23,391   + 1 chunks from project.js
+2026-05-12 17:46:23,392 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/images/favicons (1 files)
+2026-05-12 17:46:23,392 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/fonts (1 files)
+2026-05-12 17:46:23,392 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core (6 files)
+2026-05-12 17:46:25,156   + 3 chunks from mixins.py
+2026-05-12 17:46:27,289   + 6 chunks from models.py
+2026-05-12 17:46:27,425   + 1 chunks from apps.py
+2026-05-12 17:46:27,610   + 1 chunks from tests.py
+2026-05-12 17:46:27,781   + 1 chunks from admin.py
+2026-05-12 17:46:27,782 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core/migrations (1 files)
+2026-05-12 17:46:27,783 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib (1 files)
+2026-05-12 17:46:28,422   + 1 chunks from __init__.py
+2026-05-12 17:46:28,423 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites (1 files)
+2026-05-12 17:46:29,042   + 1 chunks from __init__.py
+2026-05-12 17:46:29,043 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites/migrations (2 files)
+2026-05-12 17:46:29,661   + 1 chunks from __init__.py
+2026-05-12 17:46:31,636   + 1 chunks from 0001_initial.py
+2026-05-12 17:46:31,637 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale (1 files)
+2026-05-12 17:46:35,759 Progress: 300 chunks
+2026-05-12 17:46:35,759   + 4 chunks from README.md
+2026-05-12 17:46:35,760 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale/en_US/LC_MESSAGES (1 files)
+2026-05-12 17:46:35,760 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs (8 files)
+2026-05-12 17:46:35,948   + 1 chunks from __init__.py
+2026-05-12 17:46:44,345   + 6 chunks from conf.py
+2026-05-12 17:46:44,345 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs/api (24 files)
+2026-05-12 17:46:44,346 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config (6 files)
+2026-05-12 17:46:48,750   + 4 chunks from urls.py
+2026-05-12 17:46:49,562   + 1 chunks from asgi.py
+2026-05-12 17:46:51,300   + 2 chunks from api_router.py
+2026-05-12 17:46:52,674   + 1 chunks from websocket.py
+2026-05-12 17:46:55,746   + 4 chunks from wsgi.py
+2026-05-12 17:46:55,746 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config/settings (5 files)
+2026-05-12 17:47:03,717   + 4 chunks from test.py
+2026-05-12 17:47:31,697   + 17 chunks from production.py
+2026-05-12 17:47:49,312 Progress: 350 chunks
+2026-05-12 17:48:34,855   + 38 chunks from base.py
+2026-05-12 17:48:49,052   + 7 chunks from local.py
+2026-05-12 17:48:49,054 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend (17 files)
+2026-05-12 17:48:51,094   + 2 chunks from vite.config.js
+2026-05-12 17:48:53,647   + 2 chunks from eslint.config.js
+2026-05-12 17:48:57,742   + 3 chunks from README.md
+2026-05-12 17:49:00,398   + 2 chunks from index.html
+2026-05-12 17:49:00,399 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public (1 files)
+2026-05-12 17:49:00,399 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public/mock (6 files)
+2026-05-12 17:49:00,400 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src (3 files)
+2026-05-12 17:49:01,209   + 1 chunks from config.js
+2026-05-12 17:49:01,779   + 1 chunks from main.js
+2026-05-12 17:49:01,780 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/views (9 files)
+2026-05-12 17:49:01,780 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/assets (3 files)
+2026-05-12 17:49:01,780 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/router (1 files)
+2026-05-12 17:49:05,793 Progress: 400 chunks
+2026-05-12 17:49:05,794   + 4 chunks from index.js
+2026-05-12 17:49:05,794 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/components (6 files)
+2026-05-12 17:49:05,794 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/layouts (1 files)
+2026-05-12 17:49:05,794 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/.vscode (1 files)
+2026-05-12 17:49:05,800 Completed indexing cloud: 400 chunks
+2026-05-13 09:55:43,037 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-14 10:18:03,217 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-14 11:07:41,582 Indexing project=cloud repo=/home/nixonpaliakkara/Actis_RMM/Cloud deps=[] model=nomic-embed-text
+2026-05-14 11:07:42,558 Loaded ignore patterns (230) from .gitignore/.ragignore/.ignore
+2026-05-14 11:07:42,875 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud (7 files)
+2026-05-14 11:07:43,513   + 2 chunks from compose.yaml
+2026-05-14 11:07:52,834   + 29 chunks from CLAUDE.md
+2026-05-14 11:07:54,088   + 4 chunks from README.md
+2026-05-14 11:07:54,225   + 1 chunks from compose.staging.yaml
+2026-05-14 11:07:55,077   + 3 chunks from compose.dev.yaml
+2026-05-14 11:07:55,077 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/.claude (1 files)
+2026-05-14 11:07:55,078 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend (22 files)
+2026-05-14 11:07:55,533   + 2 chunks from .readthedocs.yml
+2026-05-14 11:07:56,878   + 4 chunks from .pre-commit-config.yaml
+2026-05-14 11:07:58,074 Progress: 50 chunks
+2026-05-14 11:08:02,831   + 21 chunks from schema.yml
+2026-05-14 11:08:12,200   + 10 chunks from pyproject.toml
+2026-05-14 11:08:16,801   + 7 chunks from README.md
+2026-05-14 11:08:18,076   + 1 chunks from docker-compose.docs.yml
+2026-05-14 11:08:19,378   + 1 chunks from manage.py
+2026-05-14 11:08:19,378 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/utility (13 files)
+2026-05-14 11:08:19,379 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin (2 files)
+2026-05-14 11:08:19,761   + 1 chunks from __init__.py
+2026-05-14 11:08:20,214   + 2 chunks from conftest.py
+2026-05-14 11:08:20,215 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management (6 files)
+2026-05-14 11:08:21,009   + 2 chunks from models.py
+2026-05-14 11:08:21,111   + 1 chunks from apps.py
+2026-05-14 11:08:21,198   + 1 chunks from tests.py
+2026-05-14 11:08:21,291   + 1 chunks from views.py
+2026-05-14 11:08:21,401   + 1 chunks from admin.py
+2026-05-14 11:08:21,402 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/migrations (3 files)
+2026-05-14 11:08:23,014   + 1 chunks from 0002_initial.py
+2026-05-14 11:08:24,137   + 1 chunks from 0001_initial.py
+2026-05-14 11:08:24,137 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/api (3 files)
+2026-05-14 11:08:24,140 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users (9 files)
+2026-05-14 11:08:24,741   + 1 chunks from urls.py
+2026-05-14 11:08:25,873 Progress: 100 chunks
+2026-05-14 11:08:25,873   + 3 chunks from models.py
+2026-05-14 11:08:26,306   + 2 chunks from apps.py
+2026-05-14 11:08:26,551   + 1 chunks from context_processors.py
+2026-05-14 11:08:28,325   + 6 chunks from views.py
+2026-05-14 11:08:29,492   + 5 chunks from forms.py
+2026-05-14 11:08:32,127   + 5 chunks from adapters.py
+2026-05-14 11:08:33,047   + 1 chunks from admin.py
+2026-05-14 11:08:33,047 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/migrations (2 files)
+2026-05-14 11:08:34,765   + 1 chunks from 0001_initial.py
+2026-05-14 11:08:34,765 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/api (4 files)
+2026-05-14 11:08:35,166   + 2 chunks from serializers.py
+2026-05-14 11:08:36,068   + 2 chunks from views.py
+2026-05-14 11:08:36,603   + 3 chunks from permissions.py
+2026-05-14 11:08:36,603 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests (7 files)
+2026-05-14 11:08:36,765   + 1 chunks from test_models.py
+2026-05-14 11:08:38,485   + 2 chunks from test_forms.py
+2026-05-14 11:08:39,403   + 3 chunks from test_urls.py
+2026-05-14 11:08:40,855   + 3 chunks from factories.py
+2026-05-14 11:08:44,853   + 7 chunks from test_admin.py
+2026-05-14 11:08:48,228 Progress: 150 chunks
+2026-05-14 11:08:49,352   + 10 chunks from test_views.py
+2026-05-14 11:08:49,352 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests/api (4 files)
+2026-05-14 11:08:50,367   + 3 chunks from test_urls.py
+2026-05-14 11:08:52,426   + 4 chunks from test_views.py
+2026-05-14 11:08:53,139   + 3 chunks from test_openapi.py
+2026-05-14 11:08:53,140 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring (6 files)
+2026-05-14 11:08:53,366   + 1 chunks from models.py
+2026-05-14 11:08:53,478   + 1 chunks from apps.py
+2026-05-14 11:08:53,538   + 1 chunks from tests.py
+2026-05-14 11:08:53,617   + 1 chunks from views.py
+2026-05-14 11:08:53,713   + 1 chunks from admin.py
+2026-05-14 11:08:53,713 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/migrations (4 files)
+2026-05-14 11:08:54,499   + 1 chunks from 0003_remove_room_device_remove_devicegroup_created_by_and_more.py
+2026-05-14 11:08:55,525   + 1 chunks from 0002_initial.py
+2026-05-14 11:08:56,760   + 1 chunks from 0001_initial.py
+2026-05-14 11:08:56,760 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api (4 files)
+2026-05-14 11:08:56,862   + 1 chunks from serializers.py
+2026-05-14 11:09:03,849   + 16 chunks from views.py
+2026-05-14 11:09:03,850 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients (1 files)
+2026-05-14 11:09:03,851 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/device (3 files)
+2026-05-14 11:09:10,085 Progress: 200 chunks
+2026-05-14 11:09:10,921   + 13 chunks from clients.py
+2026-05-14 11:09:12,755   + 7 chunks from models.py
+2026-05-14 11:09:12,757 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure (6 files)
+2026-05-14 11:09:13,637   + 5 chunks from models.py
+2026-05-14 11:09:13,727   + 1 chunks from apps.py
+2026-05-14 11:09:13,818   + 1 chunks from tests.py
+2026-05-14 11:09:13,912   + 1 chunks from views.py
+2026-05-14 11:09:14,222   + 3 chunks from admin.py
+2026-05-14 11:09:14,222 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/migrations (4 files)
+2026-05-14 11:09:14,448   + 1 chunks from 0003_delete_room.py
+2026-05-14 11:09:16,086   + 1 chunks from 0002_initial.py
+2026-05-14 11:09:17,355   + 1 chunks from 0001_initial.py
+2026-05-14 11:09:17,355 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/api (4 files)
+2026-05-14 11:09:18,480   + 6 chunks from serializers.py
+2026-05-14 11:09:19,100   + 3 chunks from views.py
+2026-05-14 11:09:19,102 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access (7 files)
+2026-05-14 11:09:22,547   + 8 chunks from models.py
+2026-05-14 11:09:22,640   + 1 chunks from apps.py
+2026-05-14 11:09:22,740   + 1 chunks from tests.py
+2026-05-14 11:09:22,835   + 1 chunks from views.py
+2026-05-14 11:09:24,157 Progress: 250 chunks
+2026-05-14 11:09:26,515   + 17 chunks from test_permissions.py
+2026-05-14 11:09:26,849   + 3 chunks from admin.py
+2026-05-14 11:09:26,850 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/migrations (3 files)
+2026-05-14 11:09:28,401   + 1 chunks from 0002_initial.py
+2026-05-14 11:09:29,803   + 1 chunks from 0001_initial.py
+2026-05-14 11:09:29,803 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/api (4 files)
+2026-05-14 11:09:33,938   + 11 chunks from serializers.py
+2026-05-14 11:09:35,669   + 4 chunks from views.py
+2026-05-14 11:09:40,587   + 11 chunks from permissions.py
+2026-05-14 11:09:40,588 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/css (1 files)
+2026-05-14 11:09:40,588 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/js (1 files)
+2026-05-14 11:09:40,630   + 1 chunks from project.js
+2026-05-14 11:09:40,631 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/images/favicons (1 files)
+2026-05-14 11:09:40,631 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/fonts (1 files)
+2026-05-14 11:09:40,631 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core (6 files)
+2026-05-14 11:09:41,194   + 3 chunks from mixins.py
+2026-05-14 11:09:41,802 Progress: 300 chunks
+2026-05-14 11:09:41,845   + 6 chunks from models.py
+2026-05-14 11:09:41,899   + 1 chunks from apps.py
+2026-05-14 11:09:41,972   + 1 chunks from tests.py
+2026-05-14 11:09:42,032   + 1 chunks from admin.py
+2026-05-14 11:09:42,032 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core/migrations (1 files)
+2026-05-14 11:09:42,032 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib (1 files)
+2026-05-14 11:09:42,218   + 1 chunks from __init__.py
+2026-05-14 11:09:42,219 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites (1 files)
+2026-05-14 11:09:42,413   + 1 chunks from __init__.py
+2026-05-14 11:09:42,413 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites/migrations (2 files)
+2026-05-14 11:09:42,642   + 1 chunks from __init__.py
+2026-05-14 11:09:43,232   + 1 chunks from 0001_initial.py
+2026-05-14 11:09:43,233 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale (1 files)
+2026-05-14 11:09:44,502   + 4 chunks from README.md
+2026-05-14 11:09:44,502 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale/en_US/LC_MESSAGES (1 files)
+2026-05-14 11:09:44,502 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs (8 files)
+2026-05-14 11:09:44,564   + 1 chunks from __init__.py
+2026-05-14 11:09:47,145   + 6 chunks from conf.py
+2026-05-14 11:09:47,146 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs/api (24 files)
+2026-05-14 11:09:47,146 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config (6 files)
+2026-05-14 11:09:48,366   + 4 chunks from urls.py
+2026-05-14 11:09:48,610   + 1 chunks from asgi.py
+2026-05-14 11:09:49,161   + 2 chunks from api_router.py
+2026-05-14 11:09:49,541   + 1 chunks from websocket.py
+2026-05-14 11:09:50,492   + 4 chunks from wsgi.py
+2026-05-14 11:09:50,492 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config/settings (5 files)
+2026-05-14 11:09:53,021   + 4 chunks from test.py
+2026-05-14 11:10:00,970 Progress: 350 chunks
+2026-05-14 11:10:01,775   + 17 chunks from production.py
+2026-05-14 11:10:31,025   + 37 chunks from base.py
+2026-05-14 11:10:36,938   + 7 chunks from local.py
+2026-05-14 11:10:36,939 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend (17 files)
+2026-05-14 11:10:37,962   + 2 chunks from vite.config.js
+2026-05-14 11:10:39,228 Progress: 400 chunks
+2026-05-14 11:10:39,228   + 2 chunks from eslint.config.js
+2026-05-14 11:10:41,055   + 3 chunks from README.md
+2026-05-14 11:10:41,806   + 2 chunks from index.html
+2026-05-14 11:10:41,807 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public (1 files)
+2026-05-14 11:10:41,807 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public/mock (6 files)
+2026-05-14 11:10:41,807 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src (3 files)
+2026-05-14 11:10:42,036   + 1 chunks from config.js
+2026-05-14 11:10:42,198   + 1 chunks from main.js
+2026-05-14 11:10:42,198 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/views (9 files)
+2026-05-14 11:10:42,198 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/assets (3 files)
+2026-05-14 11:10:42,198 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/router (1 files)
+2026-05-14 11:10:43,387   + 4 chunks from index.js
+2026-05-14 11:10:43,388 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/components (6 files)
+2026-05-14 11:10:43,388 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/layouts (1 files)
+2026-05-14 11:10:43,388 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/.vscode (1 files)
+2026-05-14 11:10:43,392 Completed indexing cloud: 411 chunks
+2026-05-15 09:52:32,608 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-15 10:38:25,366 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 12:25:20,349 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 12:56:31,223 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 12:56:31,376 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 12:56:37,036 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 12:56:37,175 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 13:42:57,145 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-15 14:48:33,502 Socket handler error: do embedding request: Post "http://127.0.0.1:33403/v1/embeddings": EOF (status code: 500)
+2026-05-15 14:48:43,115 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 14:48:43,462 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 14:57:44,787 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 14:57:51,135 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 15:18:11,292 Socket handler error: do embedding request: Post "http://127.0.0.1:33115/v1/embeddings": EOF (status code: 500)
+2026-05-15 15:18:11,293 Socket handler error: connection refused (status code: 500)
+2026-05-15 15:18:11,292 Socket handler error: connection refused (status code: 500)
+2026-05-15 15:20:35,819 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:06,445 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:09,281 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:10,740 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:12,554 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:14,977 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:17,188 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:19,253 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:21,879 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:28,539 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:31,260 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:37,453 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:42,018 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:45,419 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:47,083 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:49,139 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:50,919 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:09:54,899 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:10:06,693 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:10:13,605 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:10:37,983 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:10:47,085 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:10:49,658 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:10:51,878 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:11:01,273 Socket handler error: [Errno 32] Broken pipe
+2026-05-15 16:11:06,392 Socket handler error: [Errno 32] Broken pipe
+2026-05-18 09:36:18,258 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-19 10:18:26,528 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-20 09:51:20,540 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-20 11:48:34,403 Socket handler error: [Errno 32] Broken pipe
+2026-05-25 10:07:09,224 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-25 10:11:15,696 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-25 11:09:21,680 Socket handler error: [Errno 32] Broken pipe
+2026-05-25 17:20:07,442 Socket handler error: [Errno 32] Broken pipe
+2026-05-25 17:20:07,526 Socket handler error: [Errno 32] Broken pipe
+2026-05-26 10:03:31,762 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-26 12:03:26,665 Socket handler error: [Errno 32] Broken pipe
+2026-05-26 12:03:27,134 Socket handler error: [Errno 32] Broken pipe
+2026-05-26 12:03:27,402 Socket handler error: [Errno 32] Broken pipe
+2026-05-26 13:07:42,429 Socket handler error: [Errno 32] Broken pipe
+2026-05-26 17:05:18,848 Socket handler error: [Errno 32] Broken pipe
+2026-05-27 10:04:41,147 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-28 09:26:32,940 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-29 10:11:01,345 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-30 09:56:52,596 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-05-30 10:01:42,673 Indexing project=backend repo=/home/nixonpaliakkara/Actis_RMM/Cloud/backend deps=[] model=nomic-embed-text
+2026-05-30 10:01:43,484 Loaded ignore patterns (149) from .gitignore/.ragignore/.ignore
+2026-05-30 10:01:44,377 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend (23 files)
+2026-05-30 10:01:44,699   + 2 chunks from .readthedocs.yml
+2026-05-30 10:01:45,394   + 4 chunks from .pre-commit-config.yaml
+2026-05-30 10:01:48,490   + 21 chunks from schema.yml
+2026-05-30 10:01:50,953   + 10 chunks from pyproject.toml
+2026-05-30 10:01:52,306   + 7 chunks from README.md
+2026-05-30 10:01:53,459 Progress: 50 chunks
+2026-05-30 10:01:58,255   + 31 chunks from handoff.md
+2026-05-30 10:01:58,446   + 1 chunks from docker-compose.docs.yml
+2026-05-30 10:01:58,689   + 1 chunks from manage.py
+2026-05-30 10:01:58,689 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/utility (13 files)
+2026-05-30 10:01:58,690 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin (2 files)
+2026-05-30 10:01:58,835   + 1 chunks from __init__.py
+2026-05-30 10:01:58,992   + 2 chunks from conftest.py
+2026-05-30 10:01:58,992 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management (5 files)
+2026-05-30 10:01:59,272   + 2 chunks from models.py
+2026-05-30 10:01:59,340   + 1 chunks from apps.py
+2026-05-30 10:01:59,406   + 1 chunks from views.py
+2026-05-30 10:01:59,470   + 1 chunks from admin.py
+2026-05-30 10:01:59,470 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/migrations (4 files)
+2026-05-30 10:01:59,622   + 1 chunks from 0002_initial.py
+2026-05-30 10:01:59,946   + 1 chunks from 0001_initial.py
+2026-05-30 10:02:00,337   + 1 chunks from 0003_initial.py
+2026-05-30 10:02:00,337 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/api (3 files)
+2026-05-30 10:02:00,338 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users (9 files)
+2026-05-30 10:02:00,488   + 1 chunks from urls.py
+2026-05-30 10:02:00,894   + 3 chunks from models.py
+2026-05-30 10:02:01,049   + 2 chunks from apps.py
+2026-05-30 10:02:01,137   + 1 chunks from context_processors.py
+2026-05-30 10:02:01,743 Progress: 100 chunks
+2026-05-30 10:02:01,830   + 6 chunks from views.py
+2026-05-30 10:02:02,310   + 5 chunks from forms.py
+2026-05-30 10:02:03,129   + 5 chunks from adapters.py
+2026-05-30 10:02:03,375   + 1 chunks from admin.py
+2026-05-30 10:02:03,376 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/migrations (2 files)
+2026-05-30 10:02:03,781   + 1 chunks from 0001_initial.py
+2026-05-30 10:02:03,782 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/api (4 files)
+2026-05-30 10:02:03,960   + 2 chunks from serializers.py
+2026-05-30 10:02:04,250   + 2 chunks from views.py
+2026-05-30 10:02:04,575   + 3 chunks from permissions.py
+2026-05-30 10:02:04,575 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests (7 files)
+2026-05-30 10:02:04,665   + 1 chunks from test_models.py
+2026-05-30 10:02:05,117   + 2 chunks from test_forms.py
+2026-05-30 10:02:05,443   + 3 chunks from test_urls.py
+2026-05-30 10:02:05,870   + 3 chunks from factories.py
+2026-05-30 10:02:07,191   + 7 chunks from test_admin.py
+2026-05-30 10:02:08,998   + 10 chunks from test_views.py
+2026-05-30 10:02:08,998 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests/api (4 files)
+2026-05-30 10:02:09,320   + 3 chunks from test_urls.py
+2026-05-30 10:02:09,576 Progress: 150 chunks
+2026-05-30 10:02:09,984   + 4 chunks from test_views.py
+2026-05-30 10:02:10,313   + 3 chunks from test_openapi.py
+2026-05-30 10:02:10,313 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring (6 files)
+2026-05-30 10:02:10,509   + 1 chunks from urls.py
+2026-05-30 10:02:10,900   + 2 chunks from models.py
+2026-05-30 10:02:10,969   + 1 chunks from apps.py
+2026-05-30 10:02:11,036   + 1 chunks from views.py
+2026-05-30 10:02:11,101   + 1 chunks from admin.py
+2026-05-30 10:02:11,102 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/migrations (4 files)
+2026-05-30 10:02:11,499   + 1 chunks from 0003_onpremsystem_alter_alerts_onpremdevice_and_more.py
+2026-05-30 10:02:11,885   + 1 chunks from 0002_initial.py
+2026-05-30 10:02:12,245   + 1 chunks from 0001_initial.py
+2026-05-30 10:02:12,245 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api (4 files)
+2026-05-30 10:02:12,404   + 2 chunks from serializers.py
+2026-05-30 10:02:17,293   + 29 chunks from views.py
+2026-05-30 10:02:17,293 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients (1 files)
+2026-05-30 10:02:17,293 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/vtiger (2 files)
+2026-05-30 10:02:17,837   + 2 chunks from models.py
+2026-05-30 10:02:18,134 Progress: 200 chunks
+2026-05-30 10:02:18,134   + 2 chunks from vtiger.py
+2026-05-30 10:02:18,134 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/room (3 files)
+2026-05-30 10:02:19,547   + 8 chunks from clients.py
+2026-05-30 10:02:19,772   + 3 chunks from models.py
+2026-05-30 10:02:19,772 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/mqtt (3 files)
+2026-05-30 10:02:19,958   + 2 chunks from publisher.py
+2026-05-30 10:02:19,958 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/device (3 files)
+2026-05-30 10:02:22,354   + 15 chunks from clients.py
+2026-05-30 10:02:23,303   + 10 chunks from models.py
+2026-05-30 10:02:23,303 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure (5 files)
+2026-05-30 10:02:23,812   + 5 chunks from models.py
+2026-05-30 10:02:23,881   + 1 chunks from apps.py
+2026-05-30 10:02:23,948   + 1 chunks from views.py
+2026-05-30 10:02:24,153   + 3 chunks from admin.py
+2026-05-30 10:02:24,153 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/migrations (3 files)
+2026-05-30 10:02:24,545   + 1 chunks from 0002_initial.py
+2026-05-30 10:02:24,915 Progress: 250 chunks
+2026-05-30 10:02:24,915   + 1 chunks from 0001_initial.py
+2026-05-30 10:02:24,915 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/api (4 files)
+2026-05-30 10:02:25,421   + 6 chunks from serializers.py
+2026-05-30 10:02:25,812   + 3 chunks from views.py
+2026-05-30 10:02:25,813 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access (5 files)
+2026-05-30 10:02:27,405   + 11 chunks from models.py
+2026-05-30 10:02:27,473   + 1 chunks from apps.py
+2026-05-30 10:02:27,538   + 1 chunks from views.py
+2026-05-30 10:02:27,741   + 3 chunks from admin.py
+2026-05-30 10:02:27,741 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/migrations (5 files)
+2026-05-30 10:02:27,891   + 1 chunks from 0004_tenantmember_unique_tenant_member_per_user.py
+2026-05-30 10:02:28,047   + 1 chunks from 0002_initial.py
+2026-05-30 10:02:28,426   + 1 chunks from 0001_initial.py
+2026-05-30 10:02:28,786   + 1 chunks from 0003_initial.py
+2026-05-30 10:02:28,786 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/api (4 files)
+2026-05-30 10:02:31,673   + 15 chunks from serializers.py
+2026-05-30 10:02:32,885 Progress: 300 chunks
+2026-05-30 10:02:32,885   + 6 chunks from views.py
+2026-05-30 10:02:36,277   + 15 chunks from permissions.py
+2026-05-30 10:02:36,277 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/tests (3 files)
+2026-05-30 10:02:41,859   + 33 chunks from test_permissions.py
+2026-05-30 10:02:42,356 Progress: 350 chunks
+2026-05-30 10:02:44,947   + 15 chunks from test_member_views.py
+2026-05-30 10:02:44,948 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/css (1 files)
+2026-05-30 10:02:44,948 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/js (1 files)
+2026-05-30 10:02:45,019   + 1 chunks from project.js
+2026-05-30 10:02:45,019 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/images/favicons (1 files)
+2026-05-30 10:02:45,019 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/fonts (1 files)
+2026-05-30 10:02:45,019 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core (6 files)
+2026-05-30 10:02:45,348   + 3 chunks from mixins.py
+2026-05-30 10:02:46,070   + 7 chunks from models.py
+2026-05-30 10:02:46,137   + 1 chunks from apps.py
+2026-05-30 10:02:46,565   + 4 chunks from middleware.py
+2026-05-30 10:02:46,631   + 1 chunks from admin.py
+2026-05-30 10:02:46,631 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core/migrations (1 files)
+2026-05-30 10:02:46,631 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib (1 files)
+2026-05-30 10:02:46,773   + 1 chunks from __init__.py
+2026-05-30 10:02:46,774 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites (1 files)
+2026-05-30 10:02:46,919   + 1 chunks from __init__.py
+2026-05-30 10:02:46,919 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites/migrations (2 files)
+2026-05-30 10:02:47,061   + 1 chunks from __init__.py
+2026-05-30 10:02:47,317   + 1 chunks from 0001_initial.py
+2026-05-30 10:02:47,317 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale (1 files)
+2026-05-30 10:02:48,036   + 4 chunks from README.md
+2026-05-30 10:02:48,036 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale/en_US/LC_MESSAGES (1 files)
+2026-05-30 10:02:48,036 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs (9 files)
+2026-05-30 10:02:48,103   + 1 chunks from __init__.py
+2026-05-30 10:02:49,307   + 6 chunks from conf.py
+2026-05-30 10:02:49,307 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs/api (24 files)
+2026-05-30 10:02:49,307 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config (6 files)
+2026-05-30 10:02:49,982   + 4 chunks from urls.py
+2026-05-30 10:02:50,130 Progress: 400 chunks
+2026-05-30 10:02:50,130   + 1 chunks from asgi.py
+2026-05-30 10:02:50,852   + 4 chunks from api_router.py
+2026-05-30 10:02:51,043   + 1 chunks from websocket.py
+2026-05-30 10:02:51,604   + 4 chunks from wsgi.py
+2026-05-30 10:02:51,604 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config/settings (5 files)
+2026-05-30 10:02:52,693   + 4 chunks from test.py
+2026-05-30 10:02:56,653   + 17 chunks from production.py
+2026-05-30 10:03:01,350 Progress: 450 chunks
+2026-05-30 10:03:05,390   + 38 chunks from base.py
+2026-05-30 10:03:07,174   + 7 chunks from local.py
+2026-05-30 10:03:07,179 Completed indexing backend: 475 chunks
+2026-06-01 10:10:05,949 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-01 18:18:10,731 Indexing project=actis_rmm_onprem repo=/home/nixonpaliakkara/Actis-RMM-onprem deps=['actis_rmm'] model=nomic-embed-text
+2026-06-01 18:18:10,781 Loaded ignore patterns (20) from .gitignore/.ragignore/.ignore
+2026-06-01 18:18:12,231 Scanning /home/nixonpaliakkara/Actis-RMM-onprem (9 files)
+2026-06-01 18:18:12,767   + 2 chunks from docker-compose.yml
+2026-06-01 18:18:14,394   + 6 chunks from devicescan.py
+2026-06-01 18:18:14,629   + 1 chunks from docker-compose-prod.yml
+2026-06-01 18:18:14,629 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate (4 files)
+2026-06-01 18:18:14,630 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate/migrations (7 files)
+2026-06-01 18:18:14,631 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers (4 files)
+2026-06-01 18:18:14,631 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/main (1 files)
+2026-06-01 18:18:14,631 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/models (2 files)
+2026-06-01 18:18:14,631 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/jobs (2 files)
+2026-06-01 18:18:14,631 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/db (1 files)
+2026-06-01 18:18:14,631 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/config (1 files)
+2026-06-01 18:18:14,631 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/alerttypes (2 files)
+2026-06-01 18:18:14,632 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API (4 files)
+2026-06-01 18:18:14,632 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/handlers (6 files)
+2026-06-01 18:18:14,632 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/middleware (1 files)
+2026-06-01 18:18:14,632 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/main (1 files)
+2026-06-01 18:18:14,632 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/assets (2 files)
+2026-06-01 18:18:14,632 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/docs (3 files)
+2026-06-01 18:18:22,756 Progress: 50 chunks
+2026-06-01 18:18:27,418   + 65 chunks from swagger.yaml
+2026-06-01 18:18:27,418 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/models (3 files)
+2026-06-01 18:18:27,419 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/db (1 files)
+2026-06-01 18:18:27,428 Completed indexing actis_rmm_onprem: 74 chunks
+2026-06-02 10:29:56,755 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-02 12:45:54,390 Socket handler error: [Errno 32] Broken pipe
+2026-06-03 10:00:45,339 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-03 10:33:57,491 Socket handler error: [Errno 32] Broken pipe
+2026-06-03 11:52:35,879 Socket handler error: [Errno 32] Broken pipe
+2026-06-04 10:17:06,318 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-04 10:22:22,449 Socket handler error: [Errno 32] Broken pipe
+2026-06-04 10:22:25,658 Socket handler error: [Errno 32] Broken pipe
+2026-06-04 10:33:00,092 Socket handler error: [Errno 32] Broken pipe
+2026-06-04 10:53:15,436 Socket handler error: [Errno 32] Broken pipe
+2026-06-04 11:12:32,561 Socket handler error: [Errno 32] Broken pipe
+2026-06-04 11:12:36,748 Socket handler error: [Errno 32] Broken pipe
+2026-06-04 11:43:58,484 Socket handler error: [Errno 32] Broken pipe
+2026-06-04 11:51:37,754 Socket handler error: [Errno 32] Broken pipe
+2026-06-05 10:07:51,968 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-05 18:24:35,364 Socket handler error: [Errno 32] Broken pipe
+2026-06-08 09:55:47,757 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-08 16:58:01,986 Socket handler error: [Errno 32] Broken pipe
+2026-06-08 19:01:01,733 Socket handler error: [Errno 32] Broken pipe
+2026-06-09 10:18:41,113 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-09 11:02:13,231 Socket handler error: [Errno 32] Broken pipe
+2026-06-09 11:51:31,273 Socket handler error: [Errno 32] Broken pipe
+2026-06-09 17:10:46,281 Socket handler error: [Errno 32] Broken pipe
+2026-06-09 17:32:51,423 Socket handler error: [Errno 32] Broken pipe
+2026-06-10 10:30:13,097 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-10 17:21:00,383 Socket handler error: [Errno 32] Broken pipe
+2026-06-10 17:44:10,215 Socket handler error: [Errno 32] Broken pipe
+2026-06-10 18:08:20,810 Socket handler error: [Errno 32] Broken pipe
+2026-06-10 18:14:26,982 Socket handler error: [Errno 32] Broken pipe
+2026-06-11 10:43:20,914 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-11 12:36:09,277 Socket handler error: [Errno 32] Broken pipe
+2026-06-11 15:06:28,654 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-11 15:22:41,164 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-11 15:57:26,418 Socket handler error: [Errno 32] Broken pipe
+2026-06-12 10:11:36,740 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-12 10:40:06,046 Indexing project=cloud repo=/home/nixonpaliakkara/Actis_RMM/Cloud deps=[] model=nomic-embed-text
+2026-06-12 10:40:07,515 Loaded ignore patterns (233) from .gitignore/.ragignore/.ignore
+2026-06-12 10:40:07,589 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud (7 files)
+2026-06-12 10:40:08,012   + 2 chunks from compose.yaml
+2026-06-12 10:40:14,497   + 32 chunks from CLAUDE.md
+2026-06-12 10:40:15,229   + 4 chunks from README.md
+2026-06-12 10:40:15,756   + 3 chunks from compose.staging.yaml
+2026-06-12 10:40:16,350   + 3 chunks from compose.dev.yaml
+2026-06-12 10:40:16,350 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/sse (13 files)
+2026-06-12 10:40:16,963   + 3 chunks from valkey_subscriber.py
+2026-06-12 10:40:17,170   + 1 chunks from pyproject.toml
+2026-06-12 10:40:17,357 Progress: 50 chunks
+2026-06-12 10:40:17,357   + 2 chunks from db.py
+2026-06-12 10:40:17,456   + 1 chunks from config.py
+2026-06-12 10:40:18,225   + 2 chunks from session_auth.py
+2026-06-12 10:40:18,752   + 3 chunks from main.py
+2026-06-12 10:40:18,753 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/ingestion (15 files)
+2026-06-12 10:40:19,031   + 3 chunks from valkey_store.py
+2026-06-12 10:40:19,252   + 1 chunks from pyproject.toml
+2026-06-12 10:40:19,438   + 2 chunks from db.py
+2026-06-12 10:40:19,652   + 1 chunks from config.py
+2026-06-12 10:40:20,384   + 3 chunks from ticket_client.py
+2026-06-12 10:40:20,876   + 2 chunks from auth.py
+2026-06-12 10:40:21,090   + 1 chunks from email_sender.py
+2026-06-12 10:40:22,384   + 7 chunks from main.py
+2026-06-12 10:40:22,384 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/.claude (2 files)
+2026-06-12 10:40:27,679 Progress: 100 chunks
+2026-06-12 10:40:40,359 Progress: 150 chunks
+2026-06-12 10:40:54,087 Progress: 200 chunks
+2026-06-12 10:41:00,788   + 149 chunks from handoff.md
+2026-06-12 10:41:00,789 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend (21 files)
+2026-06-12 10:41:01,165   + 2 chunks from .readthedocs.yml
+2026-06-12 10:41:02,075   + 4 chunks from .pre-commit-config.yaml
+2026-06-12 10:41:05,842 Progress: 250 chunks
+2026-06-12 10:41:06,123   + 21 chunks from schema.yml
+2026-06-12 10:41:09,410   + 10 chunks from pyproject.toml
+2026-06-12 10:41:11,215   + 7 chunks from README.md
+2026-06-12 10:41:11,477   + 1 chunks from docker-compose.docs.yml
+2026-06-12 10:41:11,793   + 1 chunks from manage.py
+2026-06-12 10:41:11,794 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/utility (13 files)
+2026-06-12 10:41:11,795 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin (2 files)
+2026-06-12 10:41:12,007   + 1 chunks from __init__.py
+2026-06-12 10:41:12,240   + 2 chunks from conftest.py
+2026-06-12 10:41:12,241 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management (5 files)
+2026-06-12 10:41:12,647   + 2 chunks from models.py
+2026-06-12 10:41:12,738   + 1 chunks from apps.py
+2026-06-12 10:41:12,741 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/migrations (4 files)
+2026-06-12 10:41:12,933   + 1 chunks from 0002_initial.py
+2026-06-12 10:41:13,358   + 1 chunks from 0001_initial.py
+2026-06-12 10:41:13,913   + 1 chunks from 0003_initial.py
+2026-06-12 10:41:13,913 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/api (3 files)
+2026-06-12 10:41:13,914 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users (9 files)
+2026-06-12 10:41:14,207   + 1 chunks from urls.py
+2026-06-12 10:41:14,825   + 3 chunks from models.py
+2026-06-12 10:41:15,069   + 2 chunks from apps.py
+2026-06-12 10:41:15,196   + 1 chunks from context_processors.py
+2026-06-12 10:41:16,142   + 6 chunks from views.py
+2026-06-12 10:41:16,787   + 5 chunks from forms.py
+2026-06-12 10:41:17,347 Progress: 300 chunks
+2026-06-12 10:41:17,921   + 5 chunks from adapters.py
+2026-06-12 10:41:18,265   + 1 chunks from admin.py
+2026-06-12 10:41:18,265 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/migrations (2 files)
+2026-06-12 10:41:18,843   + 1 chunks from 0001_initial.py
+2026-06-12 10:41:18,843 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/api (4 files)
+2026-06-12 10:41:19,112   + 2 chunks from serializers.py
+2026-06-12 10:41:19,543   + 2 chunks from views.py
+2026-06-12 10:41:20,011   + 3 chunks from permissions.py
+2026-06-12 10:41:20,011 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests (7 files)
+2026-06-12 10:41:20,155   + 1 chunks from test_models.py
+2026-06-12 10:41:20,803   + 2 chunks from test_forms.py
+2026-06-12 10:41:21,277   + 3 chunks from test_urls.py
+2026-06-12 10:41:21,866   + 3 chunks from factories.py
+2026-06-12 10:41:23,770   + 7 chunks from test_admin.py
+2026-06-12 10:41:26,221   + 10 chunks from test_views.py
+2026-06-12 10:41:26,221 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests/api (4 files)
+2026-06-12 10:41:26,651   + 3 chunks from test_urls.py
+2026-06-12 10:41:27,574   + 4 chunks from test_views.py
+2026-06-12 10:41:27,989   + 3 chunks from test_openapi.py
+2026-06-12 10:41:27,989 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring (5 files)
+2026-06-12 10:41:28,781 Progress: 350 chunks
+2026-06-12 10:41:28,906   + 3 chunks from models.py
+2026-06-12 10:41:28,993   + 1 chunks from apps.py
+2026-06-12 10:41:28,995 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/migrations (6 files)
+2026-06-12 10:41:29,416   + 1 chunks from 0005_onpremsystem_is_active_onpremsystem_port_and_more.py
+2026-06-12 10:41:29,628   + 1 chunks from 0004_alter_onpremsystem_last_seen_at.py
+2026-06-12 10:41:30,180   + 1 chunks from 0003_onpremsystem_alter_alerts_onpremdevice_and_more.py
+2026-06-12 10:41:30,730   + 1 chunks from 0002_initial.py
+2026-06-12 10:41:31,244   + 1 chunks from 0001_initial.py
+2026-06-12 10:41:31,244 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api (3 files)
+2026-06-12 10:41:31,473   + 2 chunks from serializers.py
+2026-06-12 10:41:39,303   + 38 chunks from views.py
+2026-06-12 10:41:39,304 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api/api_views (4 files)
+2026-06-12 10:41:40,205 Progress: 400 chunks
+2026-06-12 10:41:41,372   + 7 chunks from onprem_stream_views.py
+2026-06-12 10:41:41,576   + 1 chunks from onprem_system_views.py
+2026-06-12 10:41:49,004   + 36 chunks from onprem_routed_views.py
+2026-06-12 10:41:49,005 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/management (1 files)
+2026-06-12 10:41:49,005 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/management/commands (2 files)
+2026-06-12 10:41:51,825 Progress: 450 chunks
+2026-06-12 10:41:52,449   + 12 chunks from update_onpremsystem.py
+2026-06-12 10:41:52,450 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients (2 files)
+2026-06-12 10:41:54,018   + 7 chunks from connection.py
+2026-06-12 10:41:54,018 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/vtiger (2 files)
+2026-06-12 10:41:54,725   + 2 chunks from models.py
+2026-06-12 10:41:55,155   + 2 chunks from vtiger.py
+2026-06-12 10:41:55,155 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/room (3 files)
+2026-06-12 10:41:57,397   + 9 chunks from clients.py
+2026-06-12 10:41:57,680   + 3 chunks from models.py
+2026-06-12 10:41:57,680 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/alerts (3 files)
+2026-06-12 10:41:59,851   + 10 chunks from clients.py
+2026-06-12 10:42:00,529   + 6 chunks from models.py
+2026-06-12 10:42:00,529 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/device (3 files)
+2026-06-12 10:42:02,336 Progress: 500 chunks
+2026-06-12 10:42:02,341 Checkpoint: 500 chunks
+2026-06-12 10:42:03,022   + 12 chunks from clients.py
+2026-06-12 10:42:04,160   + 9 chunks from models.py
+2026-06-12 10:42:04,161 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure (5 files)
+2026-06-12 10:42:04,858   + 5 chunks from models.py
+2026-06-12 10:42:04,948   + 1 chunks from apps.py
+2026-06-12 10:42:05,198   + 3 chunks from admin.py
+2026-06-12 10:42:05,199 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/migrations (3 files)
+2026-06-12 10:42:05,734   + 1 chunks from 0002_initial.py
+2026-06-12 10:42:06,260   + 1 chunks from 0001_initial.py
+2026-06-12 10:42:06,260 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/api (4 files)
+2026-06-12 10:42:07,231   + 8 chunks from serializers.py
+2026-06-12 10:42:09,496   + 5 chunks from views.py
+2026-06-12 10:42:09,497 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/fixtures (1 files)
+2026-06-12 10:42:09,497 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access (5 files)
+2026-06-12 10:42:11,728   + 11 chunks from models.py
+2026-06-12 10:42:11,813   + 1 chunks from apps.py
+2026-06-12 10:42:11,905 Progress: 550 chunks
+2026-06-12 10:42:12,080   + 3 chunks from admin.py
+2026-06-12 10:42:12,080 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/migrations (5 files)
+2026-06-12 10:42:12,295   + 1 chunks from 0004_tenantmember_unique_tenant_member_per_user.py
+2026-06-12 10:42:12,522   + 1 chunks from 0002_initial.py
+2026-06-12 10:42:13,048   + 1 chunks from 0001_initial.py
+2026-06-12 10:42:13,565   + 1 chunks from 0003_initial.py
+2026-06-12 10:42:13,565 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/api (4 files)
+2026-06-12 10:42:18,300   + 15 chunks from serializers.py
+2026-06-12 10:42:20,019   + 6 chunks from views.py
+2026-06-12 10:42:24,559   + 15 chunks from permissions.py
+2026-06-12 10:42:24,559 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/tests (3 files)
+2026-06-12 10:42:26,971 Progress: 600 chunks
+2026-06-12 10:42:31,956   + 33 chunks from test_permissions.py
+2026-06-12 10:42:36,207   + 15 chunks from test_member_views.py
+2026-06-12 10:42:36,207 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/css (1 files)
+2026-06-12 10:42:36,207 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/js (1 files)
+2026-06-12 10:42:36,293   + 1 chunks from project.js
+2026-06-12 10:42:36,293 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/images/favicons (1 files)
+2026-06-12 10:42:36,293 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/static/fonts (1 files)
+2026-06-12 10:42:36,294 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core (5 files)
+2026-06-12 10:42:37,149   + 6 chunks from mixins.py
+2026-06-12 10:42:37,693 Progress: 650 chunks
+2026-06-12 10:42:37,868   + 6 chunks from models.py
+2026-06-12 10:42:37,952   + 1 chunks from apps.py
+2026-06-12 10:42:37,954 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core/migrations (1 files)
+2026-06-12 10:42:37,954 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib (1 files)
+2026-06-12 10:42:38,141   + 1 chunks from __init__.py
+2026-06-12 10:42:38,141 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites (1 files)
+2026-06-12 10:42:38,353   + 1 chunks from __init__.py
+2026-06-12 10:42:38,353 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites/migrations (2 files)
+2026-06-12 10:42:38,555   + 1 chunks from __init__.py
+2026-06-12 10:42:38,910   + 1 chunks from 0001_initial.py
+2026-06-12 10:42:38,910 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale (1 files)
+2026-06-12 10:42:39,859   + 4 chunks from README.md
+2026-06-12 10:42:39,860 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale/en_US/LC_MESSAGES (1 files)
+2026-06-12 10:42:39,860 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs (9 files)
+2026-06-12 10:42:39,946   + 1 chunks from __init__.py
+2026-06-12 10:42:41,581   + 6 chunks from conf.py
+2026-06-12 10:42:41,581 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs/api (24 files)
+2026-06-12 10:42:41,581 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config (6 files)
+2026-06-12 10:42:42,352   + 3 chunks from urls.py
+2026-06-12 10:42:42,569   + 1 chunks from asgi.py
+2026-06-12 10:42:43,525   + 4 chunks from api_router.py
+2026-06-12 10:42:43,791   + 1 chunks from websocket.py
+2026-06-12 10:42:44,506   + 4 chunks from wsgi.py
+2026-06-12 10:42:44,506 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config/settings (5 files)
+2026-06-12 10:42:46,066   + 4 chunks from test.py
+2026-06-12 10:42:50,788 Progress: 700 chunks
+2026-06-12 10:42:51,653   + 17 chunks from production.py
+2026-06-12 10:43:04,853   + 40 chunks from base.py
+2026-06-12 10:43:07,522 Progress: 750 chunks
+2026-06-12 10:43:07,522   + 7 chunks from local.py
+2026-06-12 10:43:07,522 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend (18 files)
+2026-06-12 10:43:08,023   + 2 chunks from vite.config.js
+2026-06-12 10:43:08,579   + 2 chunks from eslint.config.js
+2026-06-12 10:43:09,365   + 3 chunks from README.md
+2026-06-12 10:43:09,921   + 2 chunks from index.html
+2026-06-12 10:43:09,922 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public (1 files)
+2026-06-12 10:43:09,922 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public/mock (6 files)
+2026-06-12 10:43:09,922 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src (3 files)
+2026-06-12 10:43:10,146   + 1 chunks from config.js
+2026-06-12 10:43:10,361   + 1 chunks from main.js
+2026-06-12 10:43:10,361 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/stores (7 files)
+2026-06-12 10:43:10,638   + 1 chunks from appBar.js
+2026-06-12 10:43:11,550   + 4 chunks from global.js
+2026-06-12 10:43:11,940   + 3 chunks from rooms.js
+2026-06-12 10:43:13,022   + 4 chunks from auth.js
+2026-06-12 10:43:14,646   + 8 chunks from alerts.js
+2026-06-12 10:43:16,803   + 10 chunks from devices.js
+2026-06-12 10:43:17,271   + 3 chunks from users.js
+2026-06-12 10:43:17,271 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/views (10 files)
+2026-06-12 10:43:17,271 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/assets (3 files)
+2026-06-12 10:43:17,271 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/composables (1 files)
+2026-06-12 10:43:17,746   + 1 chunks from useSSE.js
+2026-06-12 10:43:17,746 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/router (1 files)
+2026-06-12 10:43:18,798   + 4 chunks from index.js
+2026-06-12 10:43:18,799 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/components (8 files)
+2026-06-12 10:43:18,799 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/layouts (1 files)
+2026-06-12 10:43:18,799 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/.vscode (1 files)
+2026-06-12 10:43:18,805 Completed indexing cloud: 799 chunks
+2026-06-12 14:51:17,372 Socket handler error: [Errno 32] Broken pipe
+2026-06-12 16:02:55,389 Socket handler error: [Errno 32] Broken pipe
+2026-06-12 16:31:51,000 Socket handler error: [Errno 32] Broken pipe
+2026-06-12 17:06:21,777 Socket handler error: [Errno 32] Broken pipe
+2026-06-12 17:19:17,739 Socket handler error: [Errno 32] Broken pipe
+2026-06-15 10:21:06,810 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-15 17:25:13,676 Socket handler error: [Errno 32] Broken pipe
+2026-06-16 09:55:14,886 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-16 15:15:54,413 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-16 15:17:35,133 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-16 16:28:15,491 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-17 10:14:20,437 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-17 10:37:23,936 Socket handler error: [Errno 32] Broken pipe
+2026-06-18 10:31:28,104 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-18 12:58:11,958 Socket handler error: [Errno 32] Broken pipe
+2026-06-18 15:26:24,449 Socket handler error: [Errno 32] Broken pipe
+2026-06-18 17:49:59,136 Socket handler error: [Errno 32] Broken pipe
+2026-06-18 18:01:09,753 Socket handler error: [Errno 32] Broken pipe
+2026-06-19 09:56:52,647 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-19 10:52:37,573 Socket handler error: [Errno 32] Broken pipe
+2026-06-22 10:03:30,463 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-22 10:48:46,945 Indexing project=cloud repo=/home/nixonpaliakkara/Actis_RMM/Cloud deps=[] model=nomic-embed-text
+2026-06-22 10:48:48,230 Loaded ignore patterns (232) from .gitignore/.ragignore/.ignore
+2026-06-22 10:48:48,863 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud (7 files)
+2026-06-22 10:48:49,243   + 2 chunks from compose.yaml
+2026-06-22 10:48:55,296   + 32 chunks from CLAUDE.md
+2026-06-22 10:48:55,989   + 4 chunks from README.md
+2026-06-22 10:48:56,688   + 4 chunks from compose.staging.yaml
+2026-06-22 10:48:57,754   + 6 chunks from compose.dev.yaml
+2026-06-22 10:48:57,754 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/sse (12 files)
+2026-06-22 10:48:57,996 Progress: 50 chunks
+2026-06-22 10:48:58,330   + 3 chunks from valkey_subscriber.py
+2026-06-22 10:48:58,527   + 1 chunks from pyproject.toml
+2026-06-22 10:48:58,621   + 1 chunks from config.py
+2026-06-22 10:48:58,772   + 1 chunks from session_auth.py
+2026-06-22 10:48:59,172   + 2 chunks from main.py
+2026-06-22 10:48:59,173 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/ingestion (15 files)
+2026-06-22 10:48:59,441   + 3 chunks from valkey_store.py
+2026-06-22 10:48:59,649   + 1 chunks from pyproject.toml
+2026-06-22 10:48:59,830   + 2 chunks from db.py
+2026-06-22 10:49:00,026   + 1 chunks from config.py
+2026-06-22 10:49:00,715   + 3 chunks from ticket_client.py
+2026-06-22 10:49:01,174   + 2 chunks from auth.py
+2026-06-22 10:49:01,376   + 1 chunks from email_sender.py
+2026-06-22 10:49:02,578   + 7 chunks from main.py
+2026-06-22 10:49:02,578 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/.claude (2 files)
+2026-06-22 10:49:07,161 Progress: 100 chunks
+2026-06-22 10:49:17,176 Progress: 150 chunks
+2026-06-22 10:49:27,466 Progress: 200 chunks
+2026-06-22 10:49:36,044   + 168 chunks from handoff.md
+2026-06-22 10:49:36,045 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend (21 files)
+2026-06-22 10:49:36,333   + 2 chunks from .readthedocs.yml
+2026-06-22 10:49:37,012 Progress: 250 chunks
+2026-06-22 10:49:37,012   + 4 chunks from .pre-commit-config.yaml
+2026-06-22 10:49:40,108   + 21 chunks from schema.yml
+2026-06-22 10:49:42,505   + 10 chunks from pyproject.toml
+2026-06-22 10:49:43,818   + 7 chunks from README.md
+2026-06-22 10:49:44,011   + 1 chunks from docker-compose.docs.yml
+2026-06-22 10:49:44,254   + 1 chunks from manage.py
+2026-06-22 10:49:44,254 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/utility (13 files)
+2026-06-22 10:49:44,255 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin (2 files)
+2026-06-22 10:49:44,402   + 1 chunks from __init__.py
+2026-06-22 10:49:44,560   + 2 chunks from conftest.py
+2026-06-22 10:49:44,561 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management (5 files)
+2026-06-22 10:49:44,847   + 2 chunks from models.py
+2026-06-22 10:49:44,915   + 1 chunks from apps.py
+2026-06-22 10:49:44,916 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/migrations (4 files)
+2026-06-22 10:49:45,068   + 1 chunks from 0002_initial.py
+2026-06-22 10:49:45,383   + 1 chunks from 0001_initial.py
+2026-06-22 10:49:45,755   + 1 chunks from 0003_initial.py
+2026-06-22 10:49:45,755 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/api (3 files)
+2026-06-22 10:49:45,756 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users (9 files)
+2026-06-22 10:49:45,950 Progress: 300 chunks
+2026-06-22 10:49:45,950   + 1 chunks from urls.py
+2026-06-22 10:49:46,360   + 3 chunks from models.py
+2026-06-22 10:49:47,137   + 3 chunks from apps.py
+2026-06-22 10:49:47,225   + 1 chunks from context_processors.py
+2026-06-22 10:49:47,924   + 6 chunks from views.py
+2026-06-22 10:49:48,415   + 5 chunks from forms.py
+2026-06-22 10:49:49,237   + 5 chunks from adapters.py
+2026-06-22 10:49:49,484   + 1 chunks from admin.py
+2026-06-22 10:49:49,484 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/migrations (2 files)
+2026-06-22 10:49:49,881   + 1 chunks from 0001_initial.py
+2026-06-22 10:49:49,882 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/api (4 files)
+2026-06-22 10:49:50,060   + 2 chunks from serializers.py
+2026-06-22 10:49:50,361   + 2 chunks from views.py
+2026-06-22 10:49:50,683   + 3 chunks from permissions.py
+2026-06-22 10:49:50,683 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests (7 files)
+2026-06-22 10:49:50,776   + 1 chunks from test_models.py
+2026-06-22 10:49:51,223   + 2 chunks from test_forms.py
+2026-06-22 10:49:51,556   + 3 chunks from test_urls.py
+2026-06-22 10:49:51,980   + 3 chunks from factories.py
+2026-06-22 10:49:53,297   + 7 chunks from test_admin.py
+2026-06-22 10:49:53,818 Progress: 350 chunks
+2026-06-22 10:49:55,101   + 10 chunks from test_views.py
+2026-06-22 10:49:55,102 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests/api (4 files)
+2026-06-22 10:49:55,432   + 3 chunks from test_urls.py
+2026-06-22 10:49:56,094   + 4 chunks from test_views.py
+2026-06-22 10:49:56,422   + 3 chunks from test_openapi.py
+2026-06-22 10:49:56,423 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring (5 files)
+2026-06-22 10:49:56,816   + 2 chunks from models.py
+2026-06-22 10:49:56,886   + 1 chunks from apps.py
+2026-06-22 10:49:56,887 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/migrations (2 files)
+2026-06-22 10:49:57,272   + 1 chunks from 0001_initial.py
+2026-06-22 10:49:57,272 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api (3 files)
+2026-06-22 10:49:57,429   + 2 chunks from serializers.py
+2026-06-22 10:49:58,518   + 4 chunks from views.py
+2026-06-22 10:49:58,518 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api/api_views (3 files)
+2026-06-22 10:49:58,671   + 1 chunks from onprem_system_views.py
+2026-06-22 10:50:02,359 Progress: 400 chunks
+2026-06-22 10:50:05,321   + 38 chunks from onprem_routed_views.py
+2026-06-22 10:50:05,322 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/management (1 files)
+2026-06-22 10:50:05,322 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/management/commands (2 files)
+2026-06-22 10:50:07,495   + 11 chunks from update_onpremsystem.py
+2026-06-22 10:50:07,496 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients (2 files)
+2026-06-22 10:50:08,602   + 7 chunks from connection.py
+2026-06-22 10:50:08,602 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/vtiger (2 files)
+2026-06-22 10:50:09,148   + 2 chunks from models.py
+2026-06-22 10:50:09,438   + 2 chunks from vtiger.py
+2026-06-22 10:50:09,438 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/room (3 files)
+2026-06-22 10:50:10,949   + 9 chunks from clients.py
+2026-06-22 10:50:11,106 Progress: 450 chunks
+2026-06-22 10:50:11,172   + 3 chunks from models.py
+2026-06-22 10:50:11,173 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/alerts (3 files)
+2026-06-22 10:50:14,309   + 19 chunks from clients.py
+2026-06-22 10:50:14,778   + 6 chunks from models.py
+2026-06-22 10:50:14,779 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/device (3 files)
+2026-06-22 10:50:16,681   + 12 chunks from clients.py
+2026-06-22 10:50:17,566   + 9 chunks from models.py
+2026-06-22 10:50:17,567 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure (5 files)
+2026-06-22 10:50:17,951 Progress: 500 chunks
+2026-06-22 10:50:17,956 Checkpoint: 500 chunks
+2026-06-22 10:50:18,088   + 5 chunks from models.py
+2026-06-22 10:50:18,156   + 1 chunks from apps.py
+2026-06-22 10:50:18,370   + 3 chunks from admin.py
+2026-06-22 10:50:18,370 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/migrations (3 files)
+2026-06-22 10:50:18,757   + 1 chunks from 0002_initial.py
+2026-06-22 10:50:19,129   + 1 chunks from 0001_initial.py
+2026-06-22 10:50:19,129 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/api (4 files)
+2026-06-22 10:50:19,883   + 8 chunks from serializers.py
+2026-06-22 10:50:21,288   + 5 chunks from views.py
+2026-06-22 10:50:21,289 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/fixtures (1 files)
+2026-06-22 10:50:21,290 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access (5 files)
+2026-06-22 10:50:22,893   + 11 chunks from models.py
+2026-06-22 10:50:22,961   + 1 chunks from apps.py
+2026-06-22 10:50:23,164   + 3 chunks from admin.py
+2026-06-22 10:50:23,164 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/migrations (4 files)
+2026-06-22 10:50:23,321   + 1 chunks from 0002_initial.py
+2026-06-22 10:50:23,697   + 1 chunks from 0001_initial.py
+2026-06-22 10:50:24,067   + 1 chunks from 0003_initial.py
+2026-06-22 10:50:24,067 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/api (4 files)
+2026-06-22 10:50:26,392 Progress: 550 chunks
+2026-06-22 10:50:27,034   + 15 chunks from serializers.py
+2026-06-22 10:50:28,217   + 6 chunks from views.py
+2026-06-22 10:50:31,628   + 15 chunks from permissions.py
+2026-06-22 10:50:31,629 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/tests (3 files)
+2026-06-22 10:50:36,220 Progress: 600 chunks
+2026-06-22 10:50:37,166   + 33 chunks from test_permissions.py
+2026-06-22 10:50:40,259   + 15 chunks from test_member_views.py
+2026-06-22 10:50:40,259 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core (5 files)
+2026-06-22 10:50:40,924   + 6 chunks from mixins.py
+2026-06-22 10:50:41,434   + 6 chunks from models.py
+2026-06-22 10:50:41,501   + 1 chunks from apps.py
+2026-06-22 10:50:41,502 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core/migrations (1 files)
+2026-06-22 10:50:41,503 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib (1 files)
+2026-06-22 10:50:41,647   + 1 chunks from __init__.py
+2026-06-22 10:50:41,648 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites (1 files)
+2026-06-22 10:50:41,796   + 1 chunks from __init__.py
+2026-06-22 10:50:41,796 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites/migrations (2 files)
+2026-06-22 10:50:41,942   + 1 chunks from __init__.py
+2026-06-22 10:50:42,196   + 1 chunks from 0001_initial.py
+2026-06-22 10:50:42,196 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale (1 files)
+2026-06-22 10:50:42,912   + 4 chunks from README.md
+2026-06-22 10:50:42,912 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale/en_US/LC_MESSAGES (1 files)
+2026-06-22 10:50:42,912 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs (9 files)
+2026-06-22 10:50:42,982   + 1 chunks from __init__.py
+2026-06-22 10:50:44,023 Progress: 650 chunks
+2026-06-22 10:50:44,171   + 6 chunks from conf.py
+2026-06-22 10:50:44,171 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs/api (24 files)
+2026-06-22 10:50:44,171 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config (6 files)
+2026-06-22 10:50:44,749   + 3 chunks from urls.py
+2026-06-22 10:50:44,900   + 1 chunks from asgi.py
+2026-06-22 10:50:45,813   + 5 chunks from api_router.py
+2026-06-22 10:50:46,006   + 1 chunks from websocket.py
+2026-06-22 10:50:46,569   + 4 chunks from wsgi.py
+2026-06-22 10:50:46,569 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config/settings (5 files)
+2026-06-22 10:50:47,650   + 4 chunks from test.py
+2026-06-22 10:50:51,644   + 17 chunks from production.py
+2026-06-22 10:50:54,908 Progress: 700 chunks
+2026-06-22 10:51:00,777   + 40 chunks from base.py
+2026-06-22 10:51:02,552   + 7 chunks from local.py
+2026-06-22 10:51:02,553 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend (20 files)
+2026-06-22 10:51:02,916   + 2 chunks from vite.config.js
+2026-06-22 10:51:03,309   + 2 chunks from eslint.config.js
+2026-06-22 10:51:03,857   + 3 chunks from README.md
+2026-06-22 10:51:04,248   + 2 chunks from index.html
+2026-06-22 10:51:04,249 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public (1 files)
+2026-06-22 10:51:04,249 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public/mock (6 files)
+2026-06-22 10:51:04,250 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src (3 files)
+2026-06-22 10:51:04,449   + 1 chunks from config.js
+2026-06-22 10:51:04,593   + 1 chunks from main.js
+2026-06-22 10:51:04,593 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/stores (7 files)
+2026-06-22 10:51:04,794   + 1 chunks from appBar.js
+2026-06-22 10:51:05,395   + 4 chunks from global.js
+2026-06-22 10:51:05,481 Progress: 750 chunks
+2026-06-22 10:51:05,689   + 3 chunks from rooms.js
+2026-06-22 10:51:06,423   + 4 chunks from auth.js
+2026-06-22 10:51:07,593   + 8 chunks from alerts.js
+2026-06-22 10:51:09,159   + 10 chunks from devices.js
+2026-06-22 10:51:09,546   + 4 chunks from users.js
+2026-06-22 10:51:09,546 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/views (10 files)
+2026-06-22 10:51:09,546 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/assets (3 files)
+2026-06-22 10:51:09,546 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/composables (1 files)
+2026-06-22 10:51:09,863   + 1 chunks from useSSE.js
+2026-06-22 10:51:09,864 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/router (1 files)
+2026-06-22 10:51:10,541   + 4 chunks from index.js
+2026-06-22 10:51:10,542 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/components (8 files)
+2026-06-22 10:51:10,542 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/layouts (1 files)
+2026-06-22 10:51:10,542 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/.vscode (1 files)
+2026-06-22 10:51:10,549 Completed indexing cloud: 783 chunks
+2026-06-22 10:51:29,467 Indexing project=actis_rmm_onprem repo=/home/nixonpaliakkara/Actis-RMM-onprem deps=['actis_rmm'] model=nomic-embed-text
+2026-06-22 10:51:29,471 Loaded ignore patterns (20) from .gitignore/.ragignore/.ignore
+2026-06-22 10:51:29,531 Scanning /home/nixonpaliakkara/Actis-RMM-onprem (14 files)
+2026-06-22 10:51:30,417   + 5 chunks from docker-compose.yml
+2026-06-22 10:51:31,702   + 6 chunks from devicescan.py
+2026-06-22 10:51:34,801   + 16 chunks from handoff.md
+2026-06-22 10:51:34,992   + 1 chunks from docker-compose-prod.yml
+2026-06-22 10:51:34,993 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate (3 files)
+2026-06-22 10:51:34,993 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate/migrations (7 files)
+2026-06-22 10:51:34,993 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers (4 files)
+2026-06-22 10:51:34,993 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/main (1 files)
+2026-06-22 10:51:34,993 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/models (2 files)
+2026-06-22 10:51:34,993 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/jobs (3 files)
+2026-06-22 10:51:34,993 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/db (1 files)
+2026-06-22 10:51:34,993 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/config (1 files)
+2026-06-22 10:51:34,993 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/alerttypes (2 files)
+2026-06-22 10:51:34,994 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API (3 files)
+2026-06-22 10:51:34,994 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/handlers (6 files)
+2026-06-22 10:51:34,994 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/middleware (1 files)
+2026-06-22 10:51:34,994 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/main (1 files)
+2026-06-22 10:51:34,994 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/assets (2 files)
+2026-06-22 10:51:34,994 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/docs (3 files)
+2026-06-22 10:51:38,223 Progress: 50 chunks
+2026-06-22 10:51:44,679   + 65 chunks from swagger.yaml
+2026-06-22 10:51:44,679 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/models (3 files)
+2026-06-22 10:51:44,679 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/db (1 files)
+2026-06-22 10:51:44,681 Completed indexing actis_rmm_onprem: 93 chunks
+2026-06-22 13:30:18,454 Indexing project=cloud repo=/home/nixonpaliakkara/Actis_RMM/Cloud deps=[] model=nomic-embed-text
+2026-06-22 13:30:19,807 Loaded ignore patterns (232) from .gitignore/.ragignore/.ignore
+2026-06-22 13:30:20,435 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud (7 files)
+2026-06-22 13:30:20,818   + 2 chunks from compose.yaml
+2026-06-22 13:30:26,754   + 32 chunks from CLAUDE.md
+2026-06-22 13:30:27,431   + 4 chunks from README.md
+2026-06-22 13:30:28,106   + 4 chunks from compose.staging.yaml
+2026-06-22 13:30:29,156   + 6 chunks from compose.dev.yaml
+2026-06-22 13:30:29,156 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/sse (12 files)
+2026-06-22 13:30:29,391 Progress: 50 chunks
+2026-06-22 13:30:29,718   + 3 chunks from valkey_subscriber.py
+2026-06-22 13:30:29,915   + 1 chunks from pyproject.toml
+2026-06-22 13:30:30,005   + 1 chunks from config.py
+2026-06-22 13:30:30,152   + 1 chunks from session_auth.py
+2026-06-22 13:30:30,552   + 2 chunks from main.py
+2026-06-22 13:30:30,553 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/ingestion (15 files)
+2026-06-22 13:30:30,820   + 3 chunks from valkey_store.py
+2026-06-22 13:30:31,025   + 1 chunks from pyproject.toml
+2026-06-22 13:30:31,203   + 2 chunks from db.py
+2026-06-22 13:30:31,393   + 1 chunks from config.py
+2026-06-22 13:30:32,072   + 3 chunks from ticket_client.py
+2026-06-22 13:30:32,518   + 2 chunks from auth.py
+2026-06-22 13:30:32,715   + 1 chunks from email_sender.py
+2026-06-22 13:30:33,901   + 7 chunks from main.py
+2026-06-22 13:30:33,901 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/.claude (2 files)
+2026-06-22 13:30:38,387 Progress: 100 chunks
+2026-06-22 13:30:48,253 Progress: 150 chunks
+2026-06-22 13:30:58,260 Progress: 200 chunks
+2026-06-22 13:31:06,627   + 168 chunks from handoff.md
+2026-06-22 13:31:06,627 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend (21 files)
+2026-06-22 13:31:06,908   + 2 chunks from .readthedocs.yml
+2026-06-22 13:31:07,588 Progress: 250 chunks
+2026-06-22 13:31:07,588   + 4 chunks from .pre-commit-config.yaml
+2026-06-22 13:31:10,633   + 21 chunks from schema.yml
+2026-06-22 13:31:12,994   + 10 chunks from pyproject.toml
+2026-06-22 13:31:14,307   + 7 chunks from README.md
+2026-06-22 13:31:14,506   + 1 chunks from docker-compose.docs.yml
+2026-06-22 13:31:14,750   + 1 chunks from manage.py
+2026-06-22 13:31:14,751 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/utility (13 files)
+2026-06-22 13:31:14,751 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin (2 files)
+2026-06-22 13:31:14,898   + 1 chunks from __init__.py
+2026-06-22 13:31:15,057   + 2 chunks from conftest.py
+2026-06-22 13:31:15,058 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management (5 files)
+2026-06-22 13:31:15,344   + 2 chunks from models.py
+2026-06-22 13:31:15,416   + 1 chunks from apps.py
+2026-06-22 13:31:15,418 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/migrations (4 files)
+2026-06-22 13:31:15,571   + 1 chunks from 0002_initial.py
+2026-06-22 13:31:15,886   + 1 chunks from 0001_initial.py
+2026-06-22 13:31:16,257   + 1 chunks from 0003_initial.py
+2026-06-22 13:31:16,257 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_management/api (3 files)
+2026-06-22 13:31:16,258 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users (9 files)
+2026-06-22 13:31:16,448 Progress: 300 chunks
+2026-06-22 13:31:16,448   + 1 chunks from urls.py
+2026-06-22 13:31:16,862   + 3 chunks from models.py
+2026-06-22 13:31:17,633   + 3 chunks from apps.py
+2026-06-22 13:31:17,724   + 1 chunks from context_processors.py
+2026-06-22 13:31:18,407   + 6 chunks from views.py
+2026-06-22 13:31:18,885   + 5 chunks from forms.py
+2026-06-22 13:31:19,689   + 5 chunks from adapters.py
+2026-06-22 13:31:19,935   + 1 chunks from admin.py
+2026-06-22 13:31:19,935 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/migrations (2 files)
+2026-06-22 13:31:20,319   + 1 chunks from 0001_initial.py
+2026-06-22 13:31:20,319 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/api (4 files)
+2026-06-22 13:31:20,495   + 2 chunks from serializers.py
+2026-06-22 13:31:20,789   + 2 chunks from views.py
+2026-06-22 13:31:21,106   + 3 chunks from permissions.py
+2026-06-22 13:31:21,107 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests (7 files)
+2026-06-22 13:31:21,195   + 1 chunks from test_models.py
+2026-06-22 13:31:21,641   + 2 chunks from test_forms.py
+2026-06-22 13:31:21,967   + 3 chunks from test_urls.py
+2026-06-22 13:31:22,387   + 3 chunks from factories.py
+2026-06-22 13:31:23,687   + 7 chunks from test_admin.py
+2026-06-22 13:31:24,201 Progress: 350 chunks
+2026-06-22 13:31:25,475   + 10 chunks from test_views.py
+2026-06-22 13:31:25,475 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/users/tests/api (4 files)
+2026-06-22 13:31:25,802   + 3 chunks from test_urls.py
+2026-06-22 13:31:26,457   + 4 chunks from test_views.py
+2026-06-22 13:31:26,781   + 3 chunks from test_openapi.py
+2026-06-22 13:31:26,782 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring (5 files)
+2026-06-22 13:31:27,173   + 2 chunks from models.py
+2026-06-22 13:31:27,239   + 1 chunks from apps.py
+2026-06-22 13:31:27,240 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/migrations (2 files)
+2026-06-22 13:31:27,624   + 1 chunks from 0001_initial.py
+2026-06-22 13:31:27,624 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api (3 files)
+2026-06-22 13:31:27,782   + 2 chunks from serializers.py
+2026-06-22 13:31:28,860   + 4 chunks from views.py
+2026-06-22 13:31:28,860 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/api/api_views (3 files)
+2026-06-22 13:31:29,005   + 1 chunks from onprem_system_views.py
+2026-06-22 13:31:32,668 Progress: 400 chunks
+2026-06-22 13:31:35,619   + 38 chunks from onprem_routed_views.py
+2026-06-22 13:31:35,619 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/management (1 files)
+2026-06-22 13:31:35,620 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/asset_monitoring/management/commands (2 files)
+2026-06-22 13:31:37,791   + 11 chunks from update_onpremsystem.py
+2026-06-22 13:31:37,792 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients (2 files)
+2026-06-22 13:31:38,893   + 7 chunks from connection.py
+2026-06-22 13:31:38,893 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/vtiger (2 files)
+2026-06-22 13:31:39,431   + 2 chunks from models.py
+2026-06-22 13:31:39,719   + 2 chunks from vtiger.py
+2026-06-22 13:31:39,719 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/room (3 files)
+2026-06-22 13:31:41,198   + 9 chunks from clients.py
+2026-06-22 13:31:41,356 Progress: 450 chunks
+2026-06-22 13:31:41,424   + 3 chunks from models.py
+2026-06-22 13:31:41,424 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/alerts (3 files)
+2026-06-22 13:31:44,513   + 19 chunks from clients.py
+2026-06-22 13:31:44,979   + 6 chunks from models.py
+2026-06-22 13:31:44,980 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/clients/device (3 files)
+2026-06-22 13:31:46,841   + 12 chunks from clients.py
+2026-06-22 13:31:47,698   + 9 chunks from models.py
+2026-06-22 13:31:47,699 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure (5 files)
+2026-06-22 13:31:48,081 Progress: 500 chunks
+2026-06-22 13:31:48,087 Checkpoint: 500 chunks
+2026-06-22 13:31:48,216   + 5 chunks from models.py
+2026-06-22 13:31:48,284   + 1 chunks from apps.py
+2026-06-22 13:31:48,480   + 3 chunks from admin.py
+2026-06-22 13:31:48,480 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/migrations (3 files)
+2026-06-22 13:31:48,864   + 1 chunks from 0002_initial.py
+2026-06-22 13:31:49,239   + 1 chunks from 0001_initial.py
+2026-06-22 13:31:49,239 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/api (4 files)
+2026-06-22 13:31:49,968   + 8 chunks from serializers.py
+2026-06-22 13:31:51,348   + 5 chunks from views.py
+2026-06-22 13:31:51,349 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/structure/fixtures (1 files)
+2026-06-22 13:31:51,349 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access (5 files)
+2026-06-22 13:31:52,916   + 11 chunks from models.py
+2026-06-22 13:31:52,983   + 1 chunks from apps.py
+2026-06-22 13:31:53,185   + 3 chunks from admin.py
+2026-06-22 13:31:53,185 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/migrations (4 files)
+2026-06-22 13:31:53,339   + 1 chunks from 0002_initial.py
+2026-06-22 13:31:53,708   + 1 chunks from 0001_initial.py
+2026-06-22 13:31:54,066   + 1 chunks from 0003_initial.py
+2026-06-22 13:31:54,066 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/api (4 files)
+2026-06-22 13:31:56,352 Progress: 550 chunks
+2026-06-22 13:31:56,977   + 15 chunks from serializers.py
+2026-06-22 13:31:58,148   + 6 chunks from views.py
+2026-06-22 13:32:01,512   + 15 chunks from permissions.py
+2026-06-22 13:32:01,512 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/access/tests (3 files)
+2026-06-22 13:32:05,823 Progress: 600 chunks
+2026-06-22 13:32:06,745   + 33 chunks from test_permissions.py
+2026-06-22 13:32:09,811   + 15 chunks from test_member_views.py
+2026-06-22 13:32:09,811 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core (5 files)
+2026-06-22 13:32:10,469   + 6 chunks from mixins.py
+2026-06-22 13:32:10,977   + 6 chunks from models.py
+2026-06-22 13:32:11,046   + 1 chunks from apps.py
+2026-06-22 13:32:11,046 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/core/migrations (1 files)
+2026-06-22 13:32:11,047 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib (1 files)
+2026-06-22 13:32:11,189   + 1 chunks from __init__.py
+2026-06-22 13:32:11,190 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites (1 files)
+2026-06-22 13:32:11,332   + 1 chunks from __init__.py
+2026-06-22 13:32:11,333 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/cloudadmin/contrib/sites/migrations (2 files)
+2026-06-22 13:32:11,478   + 1 chunks from __init__.py
+2026-06-22 13:32:11,735   + 1 chunks from 0001_initial.py
+2026-06-22 13:32:11,735 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale (1 files)
+2026-06-22 13:32:12,455   + 4 chunks from README.md
+2026-06-22 13:32:12,456 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/locale/en_US/LC_MESSAGES (1 files)
+2026-06-22 13:32:12,456 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs (9 files)
+2026-06-22 13:32:12,526   + 1 chunks from __init__.py
+2026-06-22 13:32:13,568 Progress: 650 chunks
+2026-06-22 13:32:13,734   + 6 chunks from conf.py
+2026-06-22 13:32:13,734 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/docs/api (24 files)
+2026-06-22 13:32:13,734 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config (6 files)
+2026-06-22 13:32:14,313   + 3 chunks from urls.py
+2026-06-22 13:32:14,463   + 1 chunks from asgi.py
+2026-06-22 13:32:15,375   + 5 chunks from api_router.py
+2026-06-22 13:32:15,567   + 1 chunks from websocket.py
+2026-06-22 13:32:16,121   + 4 chunks from wsgi.py
+2026-06-22 13:32:16,121 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/backend/config/settings (5 files)
+2026-06-22 13:32:17,208   + 4 chunks from test.py
+2026-06-22 13:32:21,219   + 17 chunks from production.py
+2026-06-22 13:32:24,492 Progress: 700 chunks
+2026-06-22 13:32:30,371   + 40 chunks from base.py
+2026-06-22 13:32:32,139   + 7 chunks from local.py
+2026-06-22 13:32:32,140 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend (20 files)
+2026-06-22 13:32:32,498   + 2 chunks from vite.config.js
+2026-06-22 13:32:32,897   + 2 chunks from eslint.config.js
+2026-06-22 13:32:33,449   + 3 chunks from README.md
+2026-06-22 13:32:33,844   + 2 chunks from index.html
+2026-06-22 13:32:33,844 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public (1 files)
+2026-06-22 13:32:33,844 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/public/mock (6 files)
+2026-06-22 13:32:33,845 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src (3 files)
+2026-06-22 13:32:34,046   + 1 chunks from config.js
+2026-06-22 13:32:34,195   + 1 chunks from main.js
+2026-06-22 13:32:34,195 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/stores (7 files)
+2026-06-22 13:32:34,395   + 1 chunks from appBar.js
+2026-06-22 13:32:34,998   + 4 chunks from global.js
+2026-06-22 13:32:35,094 Progress: 750 chunks
+2026-06-22 13:32:35,303   + 3 chunks from rooms.js
+2026-06-22 13:32:36,038   + 4 chunks from auth.js
+2026-06-22 13:32:37,202   + 8 chunks from alerts.js
+2026-06-22 13:32:38,760   + 10 chunks from devices.js
+2026-06-22 13:32:39,148   + 4 chunks from users.js
+2026-06-22 13:32:39,148 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/views (10 files)
+2026-06-22 13:32:39,148 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/assets (3 files)
+2026-06-22 13:32:39,148 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/composables (1 files)
+2026-06-22 13:32:39,471   + 1 chunks from useSSE.js
+2026-06-22 13:32:39,471 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/router (1 files)
+2026-06-22 13:32:40,150   + 4 chunks from index.js
+2026-06-22 13:32:40,151 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/components (8 files)
+2026-06-22 13:32:40,151 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/src/layouts (1 files)
+2026-06-22 13:32:40,151 Scanning /home/nixonpaliakkara/Actis_RMM/Cloud/frontend/.vscode (1 files)
+2026-06-22 13:32:40,157 Completed indexing cloud: 783 chunks
+2026-06-22 13:32:54,620 Indexing project=actis_rmm_onprem repo=/home/nixonpaliakkara/Actis-RMM-onprem deps=['actis_rmm'] model=nomic-embed-text
+2026-06-22 13:32:54,621 Loaded ignore patterns (20) from .gitignore/.ragignore/.ignore
+2026-06-22 13:32:54,682 Scanning /home/nixonpaliakkara/Actis-RMM-onprem (14 files)
+2026-06-22 13:32:55,627   + 5 chunks from docker-compose.yml
+2026-06-22 13:32:56,913   + 6 chunks from devicescan.py
+2026-06-22 13:33:00,014   + 16 chunks from handoff.md
+2026-06-22 13:33:00,211   + 1 chunks from docker-compose-prod.yml
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate (3 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate/migrations (7 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers (4 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/main (1 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/models (2 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/jobs (3 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/db (1 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/config (1 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/alerttypes (2 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API (3 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/handlers (6 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/middleware (1 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/main (1 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/assets (2 files)
+2026-06-22 13:33:00,212 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/docs (3 files)
+2026-06-22 13:33:03,477 Progress: 50 chunks
+2026-06-22 13:33:09,821   + 65 chunks from swagger.yaml
+2026-06-22 13:33:09,821 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/models (3 files)
+2026-06-22 13:33:09,821 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/db (1 files)
+2026-06-22 13:33:09,824 Completed indexing actis_rmm_onprem: 93 chunks
+2026-06-22 15:59:09,374 Socket handler error: [Errno 32] Broken pipe
+2026-06-22 15:59:55,934 removed dependency core from /tmp/app
+2026-06-22 16:35:35,365 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-22 16:36:01,693 Indexing project=_smoke_lib repo=/tmp/_smoke_lib deps=[] model=nomic-embed-text
+2026-06-22 16:36:01,694 Loaded ignore patterns (1) from .gitignore/.ragignore/.ignore
+2026-06-22 16:36:03,087 Scanning /tmp/_smoke_lib (1 files)
+2026-06-22 16:36:03,357   + 2 chunks from lib.py
+2026-06-22 16:36:03,359 Completed indexing _smoke_lib: 2 chunks
+2026-06-22 16:36:03,832 Indexing project=_smoke_app repo=/tmp/_smoke_app deps=['_smoke_lib'] model=nomic-embed-text
+2026-06-22 16:36:03,833 Loaded ignore patterns (1) from .gitignore/.ragignore/.ignore
+2026-06-22 16:36:03,922 Scanning /tmp/_smoke_app (1 files)
+2026-06-22 16:36:04,118   + 1 chunks from app.py
+2026-06-22 16:36:04,121 Completed indexing _smoke_app: 1 chunks
+2026-06-22 16:37:03,525 Indexing project=_smoke_app repo=/tmp/_smoke_app deps=['_smoke_lib'] model=nomic-embed-text
+2026-06-22 16:37:03,526 Loaded ignore patterns (1) from .gitignore/.ragignore/.ignore
+2026-06-22 16:37:03,637 Scanning /tmp/_smoke_app (1 files)
+2026-06-22 16:37:03,802   + 1 chunks from app.py
+2026-06-22 16:37:03,804 Completed indexing _smoke_app: 1 chunks
+2026-06-22 16:37:03,804 Indexing project=_smoke_lib repo=/tmp/_smoke_lib deps=[] model=nomic-embed-text
+2026-06-22 16:37:03,805 Loaded ignore patterns (1) from .gitignore/.ragignore/.ignore
+2026-06-22 16:37:03,882 Scanning /tmp/_smoke_lib (1 files)
+2026-06-22 16:37:04,138   + 2 chunks from lib.py
+2026-06-22 16:37:04,141 Completed indexing _smoke_lib: 2 chunks
+2026-06-22 16:37:26,665 removed dependency _smoke_lib from /tmp/_smoke_app
+2026-06-22 16:55:55,717 Socket handler error: [Errno 32] Broken pipe
+2026-06-22 18:06:28,344 Socket handler error: [Errno 32] Broken pipe
+2026-06-23 11:00:02,810 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-23 11:02:06,125 Socket handler error: [Errno 32] Broken pipe
+2026-06-23 15:59:58,242 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-23 16:44:49,672 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-23 17:51:08,646 Socket handler error: [Errno 32] Broken pipe
+2026-06-24 10:37:18,427 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-24 11:03:15,879 Socket handler error: [Errno 32] Broken pipe
+2026-06-24 14:52:11,183 Indexing project=actis_rmm_onprem repo=/home/nixonpaliakkara/Actis-RMM-onprem deps=['actis_rmm'] model=nomic-embed-text
+2026-06-24 14:52:11,204 Loaded ignore patterns (20) from .gitignore/.ragignore/.ignore
+2026-06-24 14:52:11,861 Scanning /home/nixonpaliakkara/Actis-RMM-onprem (15 files)
+2026-06-24 14:52:12,943   + 5 chunks from docker-compose.yml
+2026-06-24 14:52:14,333   + 6 chunks from devicescan.py
+2026-06-24 14:52:14,609   + 2 chunks from docker-compose-dev.yml
+2026-06-24 14:52:22,239 Progress: 50 chunks
+2026-06-24 14:52:25,794   + 53 chunks from CLAUDE.md
+2026-06-24 14:52:26,086   + 2 chunks from docker-compose-prod.yml
+2026-06-24 14:52:26,086 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate (3 files)
+2026-06-24 14:52:26,087 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate/migrations (9 files)
+2026-06-24 14:52:26,087 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivertypes (2 files)
+2026-06-24 14:52:26,087 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers (4 files)
+2026-06-24 14:52:26,087 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/main (1 files)
+2026-06-24 14:52:26,087 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/models (2 files)
+2026-06-24 14:52:26,087 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/jobs (3 files)
+2026-06-24 14:52:26,087 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/db (1 files)
+2026-06-24 14:52:26,087 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/config (1 files)
+2026-06-24 14:52:26,088 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers (3 files)
+2026-06-24 14:52:26,088 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/samsung (1 files)
+2026-06-24 14:52:26,088 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/lumens (1 files)
+2026-06-24 14:52:26,088 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/sony (1 files)
+2026-06-24 14:52:26,088 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/standard_protocols/WOL (1 files)
+2026-06-24 14:52:26,088 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/standard_protocols/visca (1 files)
+2026-06-24 14:52:26,088 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/crestron (1 files)
+2026-06-24 14:52:26,088 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/lightware (1 files)
+2026-06-24 14:52:26,088 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/alerttypes (2 files)
+2026-06-24 14:52:26,089 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/graphify-out (9 files)
+2026-06-24 14:52:30,560   + 22 chunks from GRAPH_REPORT.md
+2026-06-24 14:52:30,560 Skip /home/nixonpaliakkara/Actis-RMM-onprem/graphify-out/graph.html (242673 bytes > 204800)
+2026-06-24 14:52:30,560 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/graphify-out/cache (1 files)
+2026-06-24 14:52:30,560 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/graphify-out/cache/semantic (6 files)
+2026-06-24 14:52:30,560 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/graphify-out/cache/ast/v0.8.46 (43 files)
+2026-06-24 14:52:30,561 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API (3 files)
+2026-06-24 14:52:30,561 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/handlers (7 files)
+2026-06-24 14:52:30,561 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/middleware (1 files)
+2026-06-24 14:52:30,561 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/main (1 files)
+2026-06-24 14:52:30,561 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/driversync (1 files)
+2026-06-24 14:52:30,561 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/assets (2 files)
+2026-06-24 14:52:30,561 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/docs (3 files)
+2026-06-24 14:52:32,213 Progress: 100 chunks
+2026-06-24 14:52:40,126 Progress: 150 chunks
+2026-06-24 14:52:43,336   + 81 chunks from swagger.yaml
+2026-06-24 14:52:43,336 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/models (3 files)
+2026-06-24 14:52:43,336 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/db (1 files)
+2026-06-24 14:52:43,349 Completed indexing actis_rmm_onprem: 171 chunks
+2026-06-24 14:53:41,009 Indexing project=actis_rmm_onprem repo=/home/nixonpaliakkara/Actis-RMM-onprem deps=['actis_rmm'] model=nomic-embed-text
+2026-06-24 14:53:41,014 Loaded ignore patterns (21) from .gitignore/.ragignore/.ignore
+2026-06-24 14:53:41,078 Scanning /home/nixonpaliakkara/Actis-RMM-onprem (16 files)
+2026-06-24 14:53:42,118   + 5 chunks from docker-compose.yml
+2026-06-24 14:53:43,530   + 6 chunks from devicescan.py
+2026-06-24 14:53:43,812   + 2 chunks from docker-compose-dev.yml
+2026-06-24 14:53:51,172 Progress: 50 chunks
+2026-06-24 14:53:54,555   + 53 chunks from CLAUDE.md
+2026-06-24 14:53:54,823   + 2 chunks from docker-compose-prod.yml
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate (3 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/migrate/migrations (9 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivertypes (2 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers (4 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/main (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/models (2 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/jobs (3 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/db (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/workers/config (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers (3 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/samsung (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/lumens (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/sony (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/standard_protocols/WOL (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/standard_protocols/visca (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/crestron (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/drivers/lightware (1 files)
+2026-06-24 14:53:54,824 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/alerttypes (2 files)
+2026-06-24 14:53:54,825 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API (3 files)
+2026-06-24 14:53:54,825 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/handlers (7 files)
+2026-06-24 14:53:54,825 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/middleware (1 files)
+2026-06-24 14:53:54,825 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/main (1 files)
+2026-06-24 14:53:54,825 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/driversync (1 files)
+2026-06-24 14:53:54,825 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/assets (2 files)
+2026-06-24 14:53:54,825 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/docs (3 files)
+2026-06-24 14:53:59,949 Progress: 100 chunks
+2026-06-24 14:54:07,134   + 81 chunks from swagger.yaml
+2026-06-24 14:54:07,134 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/models (3 files)
+2026-06-24 14:54:07,134 Scanning /home/nixonpaliakkara/Actis-RMM-onprem/API/db (1 files)
+2026-06-24 14:54:07,135 Completed indexing actis_rmm_onprem: 149 chunks
+2026-06-24 15:07:13,404 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-24 15:16:38,650 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-24 15:18:48,804 Socket handler error: [Errno 32] Broken pipe
+2026-06-24 15:18:51,813 Socket handler error: [Errno 32] Broken pipe
+2026-06-25 10:25:09,949 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-25 10:36:00,118 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-25 11:19:50,768 Socket handler error: [Errno 32] Broken pipe
+2026-06-25 17:51:16,000 Socket handler error: [Errno 32] Broken pipe
+2026-06-25 17:51:16,334 Socket handler error: [Errno 32] Broken pipe
+2026-06-26 09:59:28,582 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-26 10:10:47,161 RAG Socket Server listening on /home/nixonpaliakkara/.rag_faiss/query.sock
+2026-06-26 11:50:02,970 Socket handler error: [Errno 32] Broken pipe
+2026-06-26 15:48:13,648 Socket handler error: [Errno 32] Broken pipe
+2026-06-26 18:28:13,103 Indexing project=ooberpad repo=/home/nixonpaliakkara/ooberpad deps=[] model=nomic-embed-text
+2026-06-26 18:28:13,104 Loaded ignore patterns (1) from .gitignore/.ragignore/.ignore
+2026-06-26 18:28:13,752 Scanning /home/nixonpaliakkara/ooberpad/sections (65 files)
+2026-06-26 18:28:13,752 Scanning /home/nixonpaliakkara/ooberpad/locales (52 files)
+2026-06-26 18:28:13,752 Scanning /home/nixonpaliakkara/ooberpad/layout (3 files)
+2026-06-26 18:28:13,752 Scanning /home/nixonpaliakkara/ooberpad/templates (32 files)
+2026-06-26 18:28:13,752 Scanning /home/nixonpaliakkara/ooberpad/templates/customers (7 files)
+2026-06-26 18:28:13,752 Scanning /home/nixonpaliakkara/ooberpad/assets (139 files)
+2026-06-26 18:28:14,903   + 1 chunks from quickview.js
+2026-06-26 18:28:19,780   + 35 chunks from jquery.event.move.js
+2026-06-26 18:28:20,541   + 5 chunks from details-disclosure.js
+2026-06-26 18:28:22,505 Progress: 50 chunks
+2026-06-26 18:28:24,805   + 22 chunks from predictive-search.js
+2026-06-26 18:28:25,439   + 4 chunks from popular-products.js
+2026-06-26 18:28:26,450   + 5 chunks from interactive-section.js
+2026-06-26 18:28:27,972   + 8 chunks from product-slider-tabs.js
+2026-06-26 18:28:28,319   + 2 chunks from input.js
+2026-06-26 18:28:30,592   + 13 chunks from cart-drawer.js
+2026-06-26 18:28:30,828   + 2 chunks from pubsub.js
+2026-06-26 18:28:31,178   + 2 chunks from header.js
+2026-06-26 18:28:31,373 Progress: 100 chunks
+2026-06-26 18:28:32,993   + 10 chunks from featured-products.js
+2026-06-26 18:28:33,343   + 2 chunks from collapsible-content.js
+2026-06-26 18:28:33,632   + 2 chunks from about.js
+2026-06-26 18:28:36,252   + 9 chunks from quick-add.js
+2026-06-26 18:28:42,465 Progress: 150 chunks
+2026-06-26 18:28:48,387   + 57 chunks from global.js
+2026-06-26 18:28:49,257   + 5 chunks from product-slider.js
+2026-06-26 18:28:49,520   + 2 chunks from footer.js
+2026-06-26 18:28:50,778   + 7 chunks from details-modal.js
+2026-06-26 18:28:51,901   + 3 chunks from product-form.js
+2026-06-26 18:28:52,051   + 1 chunks from compare.js
+2026-06-26 18:28:52,481 Progress: 200 chunks
+2026-06-26 18:28:53,360   + 9 chunks from pickup-availability.js
+2026-06-26 18:28:53,426   + 1 chunks from update-slider.js
+2026-06-26 18:28:54,613   + 6 chunks from countdown.js
+2026-06-26 18:28:55,143   + 3 chunks from categories-list.js
+2026-06-26 18:28:55,189 Cap /home/nixonpaliakkara/ooberpad/assets/swiper-bundle.min.js: 359 -> 200 chunks
+2026-06-26 18:29:05,000 Progress: 250 chunks
+2026-06-26 18:29:20,432 Progress: 300 chunks
+2026-06-26 18:29:34,903 Progress: 350 chunks
+2026-06-26 18:29:49,579 Progress: 400 chunks
+2026-06-26 18:29:54,186   + 200 chunks from swiper-bundle.min.js
+2026-06-26 18:29:54,737   + 3 chunks from slideshow.js
+2026-06-26 18:29:54,967   + 2 chunks from password-modal.js
+2026-06-26 18:29:56,087   + 6 chunks from product-model.js
+2026-06-26 18:29:56,429   + 2 chunks from scroll-top.js
+2026-06-26 18:29:56,572   + 1 chunks from load-more.js
+2026-06-26 18:29:57,555   + 5 chunks from multicolumn.js
+2026-06-26 18:30:01,280 Progress: 450 chunks
+2026-06-26 18:30:04,202   + 30 chunks from facets.js
+2026-06-26 18:30:06,392   + 9 chunks from customer.js
+2026-06-26 18:30:11,453 Progress: 500 chunks
+2026-06-26 18:30:12,193   + 30 chunks from popup.js
+2026-06-26 18:30:12,193 Skip /home/nixonpaliakkara/ooberpad/assets/jquery-3.6.0.js (288580 bytes > 204800)
+2026-06-26 18:30:12,337   + 1 chunks from constants.js
+2026-06-26 18:30:15,142   + 15 chunks from parallax.js
+2026-06-26 18:30:22,838 Progress: 550 chunks
+2026-06-26 18:30:26,348   + 44 chunks from parallax.min.js
+2026-06-26 18:30:26,433   + 1 chunks from copy.js
+2026-06-26 18:30:28,325   + 7 chunks from main-product.js
+2026-06-26 18:30:31,084   + 13 chunks from jquery.twentytwenty.js
+2026-06-26 18:30:31,753   + 4 chunks from search-form.js
+2026-06-26 18:30:33,766 Progress: 600 chunks
+2026-06-26 18:30:34,052   + 13 chunks from recipient-form.js
+2026-06-26 18:30:34,142   + 1 chunks from product-card.js
+2026-06-26 18:30:34,551   + 2 chunks from product-grid.js
+2026-06-26 18:30:38,108   + 15 chunks from cart.js
+2026-06-26 18:30:38,256   + 1 chunks from search-modal.js
+2026-06-26 18:30:39,210   + 4 chunks from share.js
+2026-06-26 18:30:39,210 Scanning /home/nixonpaliakkara/ooberpad/snippets (110 files)
+2026-06-26 18:30:39,210 Scanning /home/nixonpaliakkara/ooberpad/graphify-out (8 files)
+2026-06-26 18:30:39,210 Skip /home/nixonpaliakkara/ooberpad/graphify-out/graph.html (397415 bytes > 204800)
+2026-06-26 18:30:39,210 Scanning /home/nixonpaliakkara/ooberpad/graphify-out/cache (1 files)
+2026-06-26 18:30:39,210 Scanning /home/nixonpaliakkara/ooberpad/graphify-out/cache/ast/v0.8.46 (90 files)
+2026-06-26 18:30:39,210 Scanning /home/nixonpaliakkara/ooberpad/config (3 files)
+2026-06-26 18:30:39,215 Completed indexing ooberpad: 625 chunks
+2026-06-26 18:33:38,355 Indexing project=ooberpad repo=/home/nixonpaliakkara/RAG_SERVICE deps=[] model=nomic-embed-text
+2026-06-26 18:33:38,436 Loaded ignore patterns (9) from .gitignore/.ragignore/.ignore
+2026-06-26 18:33:38,496 Scanning /home/nixonpaliakkara/RAG_SERVICE (11 files)
+2026-06-26 18:33:51,771   + 48 chunks from rag_service.py
+2026-06-26 18:33:52,151 Progress: 50 chunks
+2026-06-26 18:33:52,151   + 2 chunks from pyproject.toml
+2026-06-26 18:33:54,744   + 9 chunks from rag_mcp_server.py
+2026-06-26 18:33:59,977   + 16 chunks from graphkit.py
+2026-06-26 18:33:59,978 Completed indexing ooberpad: 75 chunks
+2026-06-26 18:34:25,095 Indexing project=ooberpad repo=/home/nixonpaliakkara/ooberpad deps=[] model=nomic-embed-text
+2026-06-26 18:34:25,096 Loaded ignore patterns (1) from .gitignore/.ragignore/.ignore
+2026-06-26 18:34:25,156 Scanning /home/nixonpaliakkara/ooberpad/sections (65 files)
+2026-06-26 18:34:31,346   + 32 chunks from product-slider.liquid
+2026-06-26 18:34:34,838 Progress: 50 chunks
+2026-06-26 18:34:36,775   + 28 chunks from main-list-collections.liquid
+2026-06-26 18:34:43,642 Progress: 100 chunks
+2026-06-26 18:34:49,385   + 69 chunks from main-article.liquid
+2026-06-26 18:34:53,310 Progress: 150 chunks
+2026-06-26 18:34:57,235   + 41 chunks from product-slider-tabs.liquid
+2026-06-26 18:35:01,925   + 23 chunks from compare.liquid
+2026-06-26 18:35:03,275 Progress: 200 chunks
+2026-06-26 18:35:04,925   + 16 chunks from brands.liquid
+2026-06-26 18:35:12,334 Progress: 250 chunks
+2026-06-26 18:35:13,973   + 50 chunks from multicolumn.liquid
+2026-06-26 18:35:21,313 Progress: 300 chunks
+2026-06-26 18:35:27,959   + 80 chunks from cards-grid.liquid
+2026-06-26 18:35:29,877 Progress: 350 chunks
+2026-06-26 18:35:34,442   + 37 chunks from main-account.liquid
+2026-06-26 18:35:38,393 Progress: 400 chunks
+2026-06-26 18:35:47,440 Progress: 450 chunks
+2026-06-26 18:35:47,972   + 77 chunks from popup.liquid
+2026-06-26 18:35:49,133   + 6 chunks from main-activate-account.liquid
