@@ -11,13 +11,15 @@ GP=$(cat graphify-out/.graphify_python)
 $GP ~/RAG_SERVICE/graphkit.py <subcommand> .
 ```
 
-No install, no rag-service dep coupling — it's a standalone single file run by the graphify interpreter. State lives under `<repo>/graphify-out/` (override with `--out`), identical to graphify's own temp layout, so the two are interchangeable mid-pipeline.
+No install, and no *import* coupling to rag-service — it's a standalone single file run by the graphify interpreter. State lives under `<repo>/graphify-out/` (override with `--out`), identical to graphify's own temp layout, so the two are interchangeable mid-pipeline.
+
+`detect` does shell out to `rag_service.py --claims` (via `../.venv/bin/python`) to learn which subtrees another rag project already owns. That is a subprocess, not an import — rag-service's deps (faiss, ollama, pathspec) are not importable under the graphify interpreter. It fails soft: a missing venv, registry or daemon just means no exclusions.
 
 ## Subcommands
 
 | cmd | does |
 |---|---|
-| `detect PATH` | scan corpus → `.graphify_detect.json` (+ prints counts) |
+| `detect PATH [--no-rag-excludes]` | scan corpus → `.graphify_detect.json` (+ prints counts). Skips subtrees a `# rag:project` directive or a nested rag project claims, so a submodule is not graphed here *and* indexed there; `--no-rag-excludes` graphs them anyway |
 | `ast PATH` | AST-extract code → `.graphify_ast.json` |
 | `semcache PATH` | check semantic cache → `.graphify_cached.json` / `.graphify_uncached.txt` |
 | `semgemini PATH` | semantic-extract uncached docs via Gemini (needs `openai` + `GEMINI_API_KEY`) |
@@ -28,7 +30,7 @@ No install, no rag-service dep coupling — it's a standalone single file run by
 | `health PATH [--directed]` | read-only integrity diagnostic (dangling/missing/collapsed edges) |
 | `relabel PATH --labels-file F [--directed]` | regen report with community labels `{"0":"Name",...}` |
 | `finish PATH` | save manifest, update `cost.json`, delete temps |
-| `autobuild PATH [--directed] [--backend none\|gemini]` | detect→ast→semantic→extract→build→health (stops before `relabel`/`finish`) |
+| `autobuild PATH [--directed] [--backend none\|gemini] [--no-rag-excludes]` | detect→ast→semantic→extract→build→health (stops before `relabel`/`finish`) |
 
 ## Semantic extraction: who does the LLM work
 

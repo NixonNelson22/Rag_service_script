@@ -1,0 +1,60 @@
+# .ragignore — gitignore syntax, plus one rag-specific directive.
+#
+# Copy to the ROOT of a repo you index, as `.ragignore`:
+#     cp ~/RAG_SERVICE/ragignore.example <repo>/.ragignore
+#
+# Collected from EVERY directory depth (like .gitignore), alongside .gitignore
+# and .ignore. Nested patterns are rebased onto the repo root, so they match
+# the same files git would.
+
+# ---------------------------------------------------------------- directives
+# `# rag:project <subdir> = <project>` claims a subtree for another registered
+# rag project. It is skipped here AND that project is added to this one's
+# depends_on, so the code stays reachable at query time but is embedded once.
+#
+# It lives inside a comment on purpose: git, ripgrep and every other tool still
+# read this file as plain gitignore.
+#
+# The named project must be registered with a live repo_path — otherwise the
+# claim is refused with a warning and the subtree indexed here, so a typo
+# degrades to "indexed twice" rather than "silently missing".
+#
+# Whitespace around `=` is free-form; a trailing slash on the path is optional.
+# rag:project Actis-RMM-cloud/  = cloud
+# rag:project Actis-RMM-onprem/ = actis_rmm_onprem
+
+# Subtrees are also claimed automatically, with no directive, when another
+# registered project's repo_path is nested under this repo — that is literally
+# the same files, so containment alone is proof.
+#
+# A submodule that merely shares an origin url with a registered project is
+# only REPORTED, never auto-skipped: a submodule is pinned to one commit while
+# a working clone of the same repo moves with every push, so the two are
+# near-never at the same revision. Skipping it means accepting the other
+# checkout's revision — a judgement call, so it takes the directive above.
+# Meanwhile identical chunks dedupe on a content hash at query time, so the
+# unchanged parts stop double-reporting on their own.
+
+# ---------------------------------------------------------------- patterns
+# Ordinary gitignore rules. Useful for build artifacts that pass the extension
+# filter but carry no meaning.
+*.img
+*.snap
+*.log
+parts/
+stage/
+prime/
+
+# Secrets must never enter an embedding store: it is searchable, long-lived,
+# outside git's reach, and re-read by later sessions. Exclude them explicitly
+# even when .gitignore already covers them — this file governs a different tool.
+.env
+.env.*
+*.key
+*.pem
+credentials.txt
+/my-model
+/my-model.pub
+
+# Negation works as in gitignore — re-include something a broader rule caught.
+!.env.example

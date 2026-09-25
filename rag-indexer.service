@@ -1,17 +1,29 @@
+# rag-indexer.service — user-scoped systemd unit for the RAG daemon.
+#
+# Install:
+#   cp rag-indexer.service ~/.config/systemd/user/rag-indexer.service
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now rag-indexer.service
+# Manage with `systemctl --user {status,restart,stop} rag-indexer.service`
+# (never kill the PID directly — systemd then thinks it stopped).
+#
+# Runs rag_service.py with NO args → socket-server (daemon) mode, listening on
+# $RAG_SOCKET (default ~/.rag_faiss/query.sock). Indexing runs in a background
+# thread inside the daemon. EMBED model defaults to nomic-embed-text (set in
+# rag_service.py); override with Environment=RAG_EMBED_MODEL=... if needed.
+# See SETUP.md for the full dependency list and reproduce steps.
+
 [Unit]
-Description=GayatriApp RAG Indexer (nightly 9PM-6AM)
+Description=RAG Indexer
 After=network.target ollama.service
 
 [Service]
 Type=simple
-User=%i
 WorkingDirectory=%h/RAG_SERVICE
+Environment=RAG_TARGET_FILE_EXT=.py,.html,.js,.ts,.tsx,.yaml,.yml,.toml,.md,.sh,.go,.json
 ExecStart=%h/RAG_SERVICE/.venv/bin/python %h/RAG_SERVICE/rag_service.py
-Environment=RAG_REPO_PATH=%h/GayatriApp/gayatri_invoice/gayatriapp
-Environment=RAG_EMBED_MODEL=all-minilm
 Restart=on-failure
 RestartSec=60s
 
 [Install]
 WantedBy=default.target
-

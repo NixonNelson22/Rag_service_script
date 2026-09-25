@@ -1,0 +1,49 @@
+# .ragconfig.toml — per-project indexer config for rag_service.
+#
+# Copy to the ROOT of a repo you index, as `.ragconfig.toml`:
+#     cp ~/RAG_SERVICE/ragconfig.example.toml <repo>/.ragconfig.toml
+#
+# Every key is optional. Omitted keys fall back to the RAG_* environment
+# defaults set in rag-indexer.service.
+#
+# ROOT ONLY. Only the .ragconfig.toml at the root of the repo being indexed is
+# read; nested ones are ignored, unlike .ragignore which is collected at every
+# depth. A submodule's own config therefore does NOT apply when a parent
+# project walks into it — those files take the parent's extension list, so the
+# same bytes chunk differently depending on which project reached them.
+# Avoid it by claiming the subtree in .ragignore instead of indexing it inline:
+#     # rag:project <submodule-dir> = <project>
+# Then the project that owns the code is the one whose config governs it.
+#
+# Unknown keys are silently ignored (no validation), so a typo like
+# `extension = [...]` fails quiet. Malformed TOML logs
+# "unparseable, falling back to defaults" and indexes with the globals.
+#
+# Every index run logs what it resolved:
+#     Config from <path>: exts=... max_file_bytes=... extra_skip_dirs=...
+
+# REPLACES the global extension list outright.
+#     ".go"         leading dot -> extension, matched case-insensitively
+#     "Dockerfile"  no dot      -> literal filename, matched exactly
+#
+# The filename form is the ONLY way to index an extensionless file, and
+# --init-config never proposes one: list them here deliberately.
+#
+# Current daemon default:
+#     .py .html .js .ts .tsx .yaml .yml .toml .md .sh .go .json
+#
+# Symbol chunking (one chunk per function/type, with names, so rag_symbol and
+# rag_expand work) exists only for .py, .go, .js/.ts/.tsx and .html. Everything
+# else is chunked as fixed-size character windows: still searchable by
+# rag_query, but invisible to rag_symbol.
+extensions = [".go", ".sql", ".yaml", ".md", "Dockerfile", "Makefile"]
+
+# UNION with the built-in skips — this can only ADD. A config cannot un-skip
+# .git, .venv, node_modules, site-packages, __pycache__, dist, build, target,
+# .next, .cache, coverage, htmlcov, .tox, .mypy_cache, .pytest_cache.
+# Matched by directory NAME at any depth, not by path.
+skip_dirs = ["vendor", "testdata", "mocks", "gen"]
+
+# Per-file size cap in bytes. Files above it are skipped with a log line.
+# Default 204800 (200 KiB).
+max_file_bytes = 400_000

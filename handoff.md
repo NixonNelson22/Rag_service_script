@@ -1,3 +1,61 @@
+# Handoff — submodule dedup, per-project config, Go chunking
+
+Working dir: `/home/nixonpaliakkara/RAG_SERVICE`
+Date: 2026-09-25
+Mode: coach-mode OVERRIDDEN by user this session — assistant wrote code. Global CLAUDE.md still say coach; override was verbal, die with session.
+
+## Problem found
+
+Three registry entries (`actis_rmm` 754, `cloud` 816, `backend` 502 chunks) all indexed `Actis_RMM/Cloud/backend/**` — same files embedded 3x — and all three pointed at `/home/nixonpaliakkara/Actis_RMM`, now gone.
+
+`Actis-RMM-local-scenario/.ragignore` already held fix as *prose comment* ("the two submodules are ALREADY separate rag projects") plus two plain ignore lines, matching `depends_on` hand-maintained in `projects.json`. Same fact twice, synced by hand. Task = make that comment machine-readable.
+
+## Decisions
+
+- **Dedup granularity per-chunk, not per-repo.** First cut gated dedup on repo `head_sha` equality; user killed it — submodule pinned, working clone move every commit, so equality fire ~never and warn constantly. Proof from this repo: submodule `Actis-RMM-onprem` @ `6b83550` vs standalone clone @ `d0384a0` (now `217f9046`), same `origin_url`. Replaced with `chunk_hash()` (blake2b, 12 bytes) stored as `chash` on every chunk; `query_hits` keys dedup on it (`CHASH_KEY`), fall back to path/line for pre-hash indexes. Identical code collapse across checkouts, diverged code stay visible from both.
+- **Subtree skipping need exact evidence.** Only two things claim subtree: explicit `# rag:project <dir> = <project>` directive in `.ragignore` (parsed by `CLAIM_RE`, live in comment so git/ripgrep still read file as plain gitignore), or registered `repo_path` nested under this repo. Shared `origin_url` is *reported only*, never auto-claimed — skipping mean accepting other checkout's revision, a judgement call.
+- Claim naming unregistered project, or one whose `repo_path` gone, is **refused with warning and indexed here** — typo degrade to "indexed twice", never "silently missing".
+- `.ragconfig.toml` at repo root: `extensions` REPLACES list, `skip_dirs` UNIONs with built-ins (cannot un-skip `.git`/`node_modules`), `max_file_bytes`. Asymmetry deliberate. Malformed TOML log and fall back to globals rather than index nothing. Root only — nested config files not read, unlike `.ragignore`.
+- **`extensions` rule: dot = extension, no dot = literal filename.** `".go"` match by suffix case-insensitively; `"Dockerfile"` match that exact name. Extensionless files are ONLY reachable via the filename form and `--init-config` never proposes one — user decides. Earlier "leading dot optional" leniency dropped: it silently turned `"Dockerfile"` into `".dockerfile"`, which match nothing.
+- **`--init-config` KEPT** (user confirmed 2026-09-25) after an accuracy audit found it overstated coverage: it proposed `Dockerfile` (inert) and counted a 1.45MB `.txt` that indexing skip for size. Fixed by giving `index_repo` and the generator ONE matcher, `wanted(fname, exts, names)`, and applying `MAX_FILE_BYTES` inside `scan_repo`. Re-verified: claimed counts == accepted counts, exact, on both `Actis-RMM-onprem` and `RAG_SERVICE`. Oversize and extensionless files now reported in comments instead of mis-counted.
+- **`is_sensitive(name)` check name, suffix AND prefix.** Routing extensionless files to a new bucket bypassed the extension-only secret filter and `.env` appeared in generated output — `Path(".env").suffix` is `""`. The test asserting no `.env`/`.pem`/`.key`/`secret` in generated text caught it. Keep that test.
+- **graphkit shells out, no import.** `graphkit.py rag_claims()` call `rag_service.py --claims <repo> --json` via `.venv/bin/python`. Verified `rag_service` NOT importable under graphify interpreter (`ModuleNotFoundError` — no faiss/ollama/pathspec there). Fail soft. Match [[feedback-reuse-cli]].
+
+## Changes
+
+- `rag_service.py`: `load_ignore_spec()` now return `(spec, claims)`; `load_repo_config()`, `resolve_claims()`, `git_identity()`, `submodules()`, `chunk_hash()`, `scan_repo()`, `generate_config()`. New CLI: `--claims REPO --json`, `--init-config REPO [--dry-run]`. `_update_registry` store `origin_url`/`head_sha`.
+- tree-sitter Go wired: `.go` → `function_declaration`, `method_declaration`, and `type_spec` unwrapped from `type_declaration` via `WRAPPER_TYPES` (Go put name on inner spec). `uv add tree-sitter-go`. Verified on real repo: 83 `.go` files → 590 chunks, 455 funcs + 86 types + 40 methods, only 9 char-chunk fallbacks.
+- `graphkit.py`: `detect` pass claimed subtrees to graphify's `extra_excludes` (gitignore syntax, anchored at scan root, applied last so it beat `.graphifyignore`/`.gitignore`); `--no-rag-excludes` overrides.
+- `~/.claude/skills/graphrag/SKILL.md`: QUERY Step 1 no longer auto-build missing graph; `reindex` marked explicit-ask-only; hardcoded `cloud`/`backend` example ids removed (both deleted — stale id fail as "no results", not error); three Honesty Rules added (unindexed extension ≠ missing code; `rag_symbol` blind outside five grammars; chunk dedup mean one hit may stand for several checkouts).
+- `test_ragconfig.py` — 8 asserts, no framework. Dead code removed: commented-out `run_daemon` loop, `COOLDOWN_SUCCESS_SEC`/`COOLDOWN_RETRY_SEC`/`DAEMON_POLL_SEC`, unused `wrappers` local. `ruff --select F,ARG,ERA` clean.
+- Examples: `ragconfig.example.toml`, `ragignore.example`.
+
+## Verified
+
+End-to-end integration test (scratchpad, sandboxed `ROOT_DIR`/`REGISTRY_PATH`, never touched `~/.rag_faiss`): built real git submodule scenario with diverged revisions. Identical file → 1 hit; diverged file → 2 hits, both revisions visible. Adding directive: umbrella 3 → 1 chunks, no `vendor-dep` paths, `depends_on` auto-wired to `['dep']` without being passed in, code still answerable via dep project. `.ragconfig.toml extensions=[".go"]` → only `.go`, chunked as `function_declaration`.
+
+## Done to live state
+
+- Deleted `actis_rmm`, `cloud`, `backend` (dead paths). `delete_project` auto-stripped them from other projects' `depends_on`.
+- `systemctl --user daemon-reload` + restart — *running* daemon had stale env missing `.go,.sh,.json`; installed unit already had them, no reload had happened.
+- Reindexed `actis_rmm_onprem`: 249 → 1341 chunks (590 `.go`, 408 `.md`, 200 `.json`, 127 `.yaml`).
+
+## Open items (priority order)
+
+1. **`cloud` unregistered, its code in no index.** `Actis-RMM-local-scenario/.ragignore` still skip `Actis-RMM-cloud/` with plain line, graphkit now exclude it too. Either re-register at `/home/nixonpaliakkara/Actis-RMM-local-scenario/Actis-RMM-cloud`, or drop ignore line and let `local_scenario` index it inline.
+2. **`local_scenario` not reindexed** — still 249 chunks from before, no `chash`, no `origin_url`/`head_sha`.
+3. Convert `Actis-RMM-local-scenario/.ragignore` plain lines to `# rag:project` directives so `depends_on` stop being hand-maintained.
+4. Dead-ish, not removed, need decision: with `run_daemon` gone, **nothing calls `index_repo(force=False)`**, so whole X11 idle apparatus (`_XScreenSaverInfo`, `_load_x_libs`, `_get_display`, `get_idle_ms`, `is_idle`, `RAG_IDLE_MS`, ~80 lines) unreachable, `force` param vestigial. Related real bug: `rag_service.py` CLI do `force=args.force or True` — always True, so `--force` is no-op.
+5. MCP server could carry this guidance to agents: `FastMCP.__init__` accept `instructions=` (confirmed in installed SDK) and `rag_mcp_server.py:13` is bare `FastMCP("rag-service")`. Strongest channel is tool's *return value* (unavoidable) — e.g. `rag_query` on zero hits naming project's configured extensions. Answered as question; not built.
+
+## Process notes (carry-forward)
+
+- Handoff live at repo ROOT `handoff.md`, NOT `.claude/handoff.md`. No `.claude/` dir in this repo. Skill's canonical path not resolve here.
+- Two corrections received this session, both saved: [[feedback-no-unprompted-indexing]] (never start index run on my own — burn iGPU embedding minutes and overwrite live store) and [[feedback-answer-questions-first]] ("can we X / I doubt X" is a question; answer and offer, don't build).
+- Previous handoff entry (nvim minuet + RAG completions) still BLOCKED, untouched this session.
+- Integration test at `<scratchpad>/test_submodule_dedup.py`, deliberately NOT in repo — need git + ollama and ~30s real embedding. Offered, not added.
+---
+
 # Handoff: nvim minuet + RAG completions
 
 ## Goal

@@ -30,6 +30,7 @@ Subcommands:
 import argparse
 import glob
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -48,11 +49,41 @@ def _write(p: Path, obj):
     p.write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
+def rag_claims(path: Path) -> dict[str, str]:
+    """Subtrees of *path* that another rag project already indexes.
+
+    Shells out to rag_service's own CLI rather than importing it: graphkit runs
+    under the graphify interpreter, which has none of rag-service's deps (faiss,
+    ollama, pathspec). Fails soft - no rag venv, no daemon, no registry all just
+    mean "no claims", and the graph is built over the whole tree as before.
+    """
+    py = Path(__file__).with_name(".venv") / "bin" / "python"
+    if not py.exists():
+        return {}
+    try:
+        r = subprocess.run([str(py), str(Path(__file__).with_name("rag_service.py")),
+                            "--claims", str(path), "--json"],
+                           capture_output=True, text=True, timeout=60)
+        if r.returncode != 0:
+            return {}
+        return json.loads(r.stdout).get("claims", {})
+    except Exception:
+        return {}
+
+
 # ---------------------------------------------------------------- detect
 def cmd_detect(args):
     from graphify.detect import detect
     out = _out(args)
-    result = detect(Path(args.path))
+    # Skip subtrees another rag project already owns, so a submodule is not
+    # graphed here AND indexed there. extra_excludes is gitignore syntax
+    # anchored at the scan root and applied last, so it wins over
+    # .graphifyignore/.gitignore.
+    claims = {} if args.no_rag_excludes else rag_claims(Path(args.path).resolve())
+    for rel, name in sorted(claims.items()):
+        print(f"excluding {rel}/ (rag project '{name}' indexes it)")
+    result = detect(Path(args.path),
+                    extra_excludes=[rel.rstrip("/") + "/" for rel in claims] or None)
     _write(out / ".graphify_detect.json", result)
     files = result.get("files", {})
     print(f"total_files {result.get('total_files', 0)}")
@@ -327,6 +358,9 @@ def main():
                  "finish", "autobuild"):
         p = sub.add_parser(name)
         p.add_argument("path")
+        if name in ("detect", "autobuild"):
+            p.add_argument("--no-rag-excludes", action="store_true",
+                           help="graph subtrees even if another rag project indexes them")
         if name in ("build", "health", "relabel", "autobuild"):
             p.add_argument("--directed", action="store_true")
         if name == "relabel":
